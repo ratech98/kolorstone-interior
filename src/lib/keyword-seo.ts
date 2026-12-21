@@ -31,6 +31,9 @@ import kitchen28 from "@/assets/seo-gallery/kitchen28.png";
 import kitchen29 from "@/assets/seo-gallery/kitchen29.png";
 import kitchen30 from "@/assets/seo-gallery/kitchen30.png";
 import kitchen31 from "@/assets/seo-gallery/kitchen31.png";
+import kitchen32 from "@/assets/seo-gallery/kitchen32.jpeg";
+import kitchen33 from "@/assets/seo-gallery/kitchen33.jpeg";
+import kitchen34 from "@/assets/seo-gallery/kitchen34.jpeg";
 import bedroom1 from "@/assets/seo-gallery/bedroom1.png";
 import bedroom2 from "@/assets/seo-gallery/bedroom2.png";
 import bedroom3 from "@/assets/seo-gallery/bedroom3.png";
@@ -489,6 +492,216 @@ export const KEYWORD_SEO_PAGES: KeywordSeoEntry[] = [
     seoTitle: "L Shaped Modular Kitchen Thanjavur | Kolorstones Home Interiors",
     seoDescription:
       "Custom L-shaped modular kitchen in Thanjavur designed for maximum corner storage and smooth workflow by Kolorstones.",
+  },
+  {
+    slug: "u-shaped-modular-kitchen-design",
+    keyword: "U shaped modular kitchen design",
+    badge: "Spacious Layout",
+    title: "U-Shaped Modular Kitchen Design",
+    description:
+      "A U-shaped modular kitchen design wraps three walls with continuous counter space and abundant storage — ideal for families in Thanjavur who love cooking together.",
+    highlights: [
+      "Maximum countertop & base-cabinet storage on three sides",
+      "Dedicated zones for prep, cooking, washing & tall pantry",
+      "Smooth corner solutions with LeMans or magic-corner units",
+    ],
+    images: [
+      { src: kitchen32, alt: "U-shaped modular kitchen design", portrait: false },
+      { src: kitchen33, alt: "Spacious U-shaped kitchen with overhead cabinets", portrait: false },
+      { src: kitchen34, alt: "Modern U-shaped kitchen layout", portrait: false },
+    ],
+    seoTitle: "U Shaped Modular Kitchen Design | Kolorstones Home Interiors",
+    seoDescription:
+      "Explore custom U-shaped modular kitchen designs with maximum storage and ergonomic workflow by Kolorstones Home Interiors.",
+  },
+  {
+    slug: "parallel-modular-kitchen-thanjavur",
+    keyword: "parallel modular kitchen Thanjavur",
+    badge: "Galley Layout",
+    title: "Parallel Modular Kitchen in Thanjavur",
+    description:
+      "Our parallel modular kitchen in Thanjavur pairs two facing counters for a highly efficient galley workflow — separating wet sink tasks from dry prep and cooking zones.",
+    highlights: [
+      "Efficient two-wall layout for narrow or long kitchen spaces",
+      "Clear separation of wet and dry work zones",
+      "Full-height tall units for oven, microwave & dry groceries",
+    ],
+    images: [
+      { src: kitchen15, alt: "Parallel modular kitchen in Thanjavur", portrait: false },
+      { src: kitchen18, alt: "Galley kitchen with tall storage", portrait: false },
+      { src: kitchen20, alt: "Parallel kitchen with chimney and hob", portrait: false },
+    ],
+    seoTitle: "Parallel Modular Kitchen Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom parallel modular kitchen in Thanjavur designed for effortless wet and dry zone separation by Kolorstones.",
+  },
+  {
+    slug: "straight-modular-kitchen-design",
+    keyword: "straight modular kitchen design",
+    badge: "Compact Living",
+    title: "Straight Modular Kitchen Design",
+    description:
+      "Designed for studio apartments and compact homes, a straight modular kitchen design keeps everything — hob, sink, and storage — along one clean, streamlined wall.",
+    highlights: [
+      "Space-saving single-wall layout for compact homes",
+      "Loft-to-floor cabinets for maximum vertical storage",
+      "Clean, clutter-free aesthetic with handleless or G-profile shutters",
+    ],
+    images: [
+      { src: kitchen28, alt: "Straight modular kitchen design", portrait: false },
+      { src: kitchen29, alt: "Single-wall modular kitchen", portrait: false },
+      { src: kitchen30, alt: "Compact straight kitchen layout", portrait: false },
+    ],
+    seoTitle: "Straight Modular Kitchen Design | Kolorstones Home Interiors",
+    seoDescription:
+      "Sleek straight modular kitchen designs for compact homes and apartments in Thanjavur by Kolorstones Home Interiors.",
+  },
+  {
+    slug: "island-modular-kitchen-thanjavur",
+    keyword: "island modular kitchen Thanjavur",
+    badge: "Luxury Kitchens",
+    title: "Island Modular Kitchen in Thanjavur",
+    description:
+      "Make your kitchen the social heart of your home with an island modular kitchen in Thanjavur — combining a central prep/breakfast counter with open-plan living.",
+    highlights: [
+      "Central island for prep, casual dining, or serving",
+      "Pendant lighting & under-counter storage drawers",
+      "Ideal for spacious villas and open-plan apartments",
+    ],
+    images: [
+      { src: kitchen2, alt: "Island modular kitchen in Thanjavur", portrait: false },
+      { src: kitchen11, alt: "Luxury island kitchen with breakfast seating", portrait: false },
+      { src: kitchen17, alt: "Open-plan island modular kitchen", portrait: false },
+    ],
+    seoTitle: "Island Modular Kitchen Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom island modular kitchen in Thanjavur with breakfast counter, pendant lighting, and premium finishes by Kolorstones.",
+  },
+  {
+    slug: "small-modular-kitchen-design-thanjavur",
+    keyword: "small modular kitchen design Thanjavur",
+    badge: "Smart Storage",
+    title: "Small Modular Kitchen Design in Thanjavur",
+    description:
+      "Big functionality in a compact footprint. Our small modular kitchen design in Thanjavur uses tall pantry pull-outs, corner organizers, and light-reflecting finishes to make your kitchen feel open and airy.",
+    highlights: [
+      "Smart vertical storage up to the ceiling",
+      "Slim bottle pull-outs & cutlery organizers for every inch",
+      "Bright glossy & pastel laminates that open up small spaces",
+    ],
+    images: [
+      { src: kitchen12, alt: "Small modular kitchen design in Thanjavur", portrait: false },
+      { src: kitchen21, alt: "Compact kitchen with smart storage", portrait: false },
+      { src: kitchen25, alt: "Space-saving modular kitchen", portrait: false },
+    ],
+    seoTitle: "Small Modular Kitchen Design Thanjavur | Kolorstones",
+    seoDescription:
+      "Maximize space with our small modular kitchen design in Thanjavur. Smart storage, BWR ply & custom 3D layouts by Kolorstones.",
+  },
+  {
+    slug: "modular-kitchen-with-chimney-and-hob",
+    keyword: "modular kitchen with chimney and hob",
+    badge: "Appliance Ready",
+    title: "Modular Kitchen with Chimney and Hob",
+    description:
+      "We design and execute your modular kitchen with chimney and hob seamlessly integrated — ensuring proper ducting, heat-resistant clearances, and concealed electrical points.",
+    highlights: [
+      "Pre-planned chimney ducting & concealed power sockets",
+      "Built-in 3-burner or 4-burner hob cutout precision",
+      "Clean, smoke-free cooking environment for Indian kitchens",
+    ],
+    images: [
+      { src: kitchen3, alt: "Modular kitchen with chimney and hob", portrait: false },
+      { src: kitchen10, alt: "Kitchen with integrated chimney and hob", portrait: false },
+      { src: kitchen16, alt: "Modern hob and chimney setup", portrait: false },
+    ],
+    seoTitle: "Modular Kitchen with Chimney and Hob | Kolorstones Thanjavur",
+    seoDescription:
+      "Complete modular kitchen with chimney and hob integration in Thanjavur. Proper ducting, 3D layout & turnkey execution by Kolorstones.",
+  },
+  {
+    slug: "modular-kitchen-cabinets-thanjavur",
+    keyword: "modular kitchen cabinets Thanjavur",
+    badge: "Custom Cabinetry",
+    title: "Modular Kitchen Cabinets in Thanjavur",
+    description:
+      "Upgrade your kitchen with durable modular kitchen cabinets in Thanjavur crafted from BWR waterproof plywood, HDHMR, and scratch-resistant acrylic or laminate shutters.",
+    highlights: [
+      "Moisture-resistant BWR ply carcass for long life",
+      "Soft-close hinges, fluted glass & profile shutters",
+      "Custom cabinet heights tailored to your family's comfort",
+    ],
+    images: [
+      { src: kitchen4, alt: "Modular kitchen cabinets in Thanjavur", portrait: false },
+      { src: kitchen9, alt: "Glass-front modular kitchen cabinets", portrait: false },
+      { src: kitchen23, alt: "Wood-finish kitchen cabinets", portrait: false },
+    ],
+    seoTitle: "Modular Kitchen Cabinets Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Durable modular kitchen cabinets in Thanjavur made with BWR waterproof ply and soft-close hardware by Kolorstones.",
+  },
+  {
+    slug: "modular-kitchen-accessories-thanjavur",
+    keyword: "modular kitchen accessories Thanjavur",
+    badge: "Hardware & Organizers",
+    title: "Modular Kitchen Accessories in Thanjavur",
+    description:
+      "From stainless-steel cutlery trays and wicker baskets to tall pantry pull-outs and corner carousels, we equip your kitchen with branded modular kitchen accessories in Thanjavur.",
+    highlights: [
+      "Tandem drawer boxes, bottle pull-outs & detergent racks",
+      "Corner magic-corner & D-tray carousel units",
+      "Branded soft-close channels built for heavy Indian cookware",
+    ],
+    images: [
+      { src: kitchen6, alt: "Modular kitchen accessories and organizers", portrait: false },
+      { src: kitchen14, alt: "Kitchen with built-in appliance & pantry accessories", portrait: false },
+      { src: kitchen24, alt: "Sleek kitchen with organized drawers", portrait: false },
+    ],
+    seoTitle: "Modular Kitchen Accessories Thanjavur | Kolorstones",
+    seoDescription:
+      "Explore branded modular kitchen accessories in Thanjavur: tandem drawers, corner units, bottle pull-outs & tall pantries at Kolorstones.",
+  },
+  {
+    slug: "kitchen-renovation-thanjavur",
+    keyword: "kitchen renovation Thanjavur",
+    badge: "Renovation",
+    title: "Kitchen Renovation in Thanjavur",
+    description:
+      "Give your old kitchen a complete modern makeover with our kitchen renovation in Thanjavur — replacing worn-out carpentry with waterproof modular cabinets, fresh countertops, and improved lighting.",
+    highlights: [
+      "Dismantling, plumbing/electrical updates & new modular fit-out",
+      "Minimal disruption with planned timeline & clean handover",
+      "Upgrade to BWR ply, soft-close hardware & modern backsplash",
+    ],
+    images: [
+      { src: kitchen5, alt: "Renovated modern kitchen in Thanjavur", portrait: false },
+      { src: kitchen19, alt: "Kitchen makeover with new cabinets", portrait: false },
+      { src: kitchen26, alt: "Bright renovated modular kitchen", portrait: false },
+    ],
+    seoTitle: "Kitchen Renovation in Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Transform your old kitchen with expert kitchen renovation in Thanjavur. Complete dismantling, 3D design & modular installation by Kolorstones.",
+  },
+  {
+    slug: "kitchen-interior-designers-thanjavur",
+    keyword: "kitchen interior designers Thanjavur",
+    badge: "Kitchen Experts",
+    title: "Kitchen Interior Designers in Thanjavur",
+    description:
+      "Our kitchen interior designers in Thanjavur blend ergonomics, ventilation, lighting, and durable materials to create kitchens that are a joy to cook in every day.",
+    highlights: [
+      "End-to-end 3D kitchen design, material selection & execution",
+      "Coordination of granite/quartz, tiles, plumbing & electrical",
+      "Backed by 10-year warranty on modular woodwork",
+    ],
+    images: [
+      { src: kitchen7, alt: "Kitchen interior designers in Thanjavur", portrait: false },
+      { src: kitchen8, alt: "Modern kitchen interior with dining view", portrait: false },
+      { src: kitchen22, alt: "Custom kitchen interior by Kolorstones", portrait: false },
+    ],
+    seoTitle: "Kitchen Interior Designers Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Hire experienced kitchen interior designers in Thanjavur for custom 3D layouts, modular cabinets, and turnkey execution.",
   },
 ];
 
