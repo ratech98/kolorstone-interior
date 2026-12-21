@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next';
 import { SITE } from '@/lib/site';
 import { LOCATIONS } from '@/lib/locations';
 import { SERVICES } from '@/lib/services';
+import { KEYWORD_SEO_PAGES } from '@/lib/keyword-seo';
 
 export const dynamic = 'force-static';
 
@@ -67,6 +68,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
   */
 
-  return [...staticPages /* , ...locationPages, ...servicePages, ...comboPages */];
+  const keywordPages: MetadataRoute.Sitemap = KEYWORD_SEO_PAGES.map((entry) => ({
+    url: `${SITE.url}/${entry.slug}`,
+    lastModified,
+    changeFrequency: 'weekly',
+    priority: 0.9,
+  }));
+
+  return [...staticPages, ...keywordPages /* , ...locationPages, ...servicePages, ...comboPages */];
 }
 
