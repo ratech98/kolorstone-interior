@@ -15,6 +15,9 @@ type Props = {
 export const dynamicParams = false;
 
 export function generateStaticParams() {
+  // Disabled from user usage
+  return [];
+  /*
   const params: { city: string; service: string }[] = [];
   for (const l of LOCATIONS) {
     for (const s of SERVICES) {
@@ -22,6 +25,7 @@ export function generateStaticParams() {
     }
   }
   return params;
+  */
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -200,7 +204,7 @@ export default async function CityServiceSeoPage({ params }: Props) {
 
         <section className="relative z-10 w-full max-w-5xl mx-auto flex flex-col items-center text-center gap-5">
           <AnimatedText animateOnLoad={true}>
-            <nav
+           { <nav
               aria-label="Breadcrumb"
               className="flex flex-wrap items-center justify-center gap-2 text-xs sm:text-sm text-[#5E5E5E]"
             >
@@ -216,7 +220,7 @@ export default async function CityServiceSeoPage({ params }: Props) {
               </Link>
               <span className="text-[#5E5E5E]/40">/</span>
               <span className="text-[#14120f] font-medium">{s.name}</span>
-            </nav>
+            </nav>}
           </AnimatedText>
 
           <AnimatedText animateOnLoad={true} delay={0.08}>

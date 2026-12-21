@@ -16,7 +16,9 @@ type Props = { params: Promise<{ service: string }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return SERVICES.map((s) => ({ service: s.slug }));
+  // Disabled from user usage
+  return [];
+  // return SERVICES.map((s) => ({ service: s.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

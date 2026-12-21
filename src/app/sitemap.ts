@@ -36,6 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
+  /*
   // Location Hub pages (e.g. /interior-designers/thanjavur, /interior-designers/trichy)
   const locationPages: MetadataRoute.Sitemap = LOCATIONS.map((loc) => ({
     url: `${SITE.url}/interior-designers/${loc.slug}`,
@@ -64,7 +65,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       });
     }
   }
+  */
 
-  return [...staticPages, ...locationPages, ...servicePages, ...comboPages];
+  return [...staticPages /* , ...locationPages, ...servicePages, ...comboPages */];
 }
 
