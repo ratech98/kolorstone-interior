@@ -1565,6 +1565,216 @@ export const KEYWORD_SEO_PAGES: KeywordSeoEntry[] = [
     seoDescription:
       "Check itemized 2BHK interior cost in Thanjavur. Get a free 3D design and custom quote from Kolorstones Home Interiors.",
   },
+  {
+    slug: "interior-designer-charges-thanjavur",
+    keyword: "interior designer charges Thanjavur",
+    badge: "Design Fees",
+    title: "Interior Designer Charges in Thanjavur",
+    description:
+      "We keep interior designer charges in Thanjavur straightforward and transparent — whether you opt for a turnkey modular package or a custom 3D design-and-execution scope.",
+    highlights: [
+      "No hidden consultation or site-measurement fees",
+      "Clear breakdown between design, material & execution costs",
+      "Flexible packages tailored to your home size and budget",
+    ],
+    images: [
+      { src: interior1, alt: "Interior design charges in Thanjavur", portrait: false },
+      { src: kitchen10, alt: "Modular kitchen design & execution", portrait: false },
+      { src: bedroom5, alt: "Master bedroom interior", portrait: false },
+    ],
+    seoTitle: "Interior Designer Charges Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Understand interior designer charges in Thanjavur with transparent turnkey quotes and zero hidden fees from Kolorstones.",
+  },
+  {
+    slug: "free-interior-design-consultation-thanjavur",
+    keyword: "free interior design consultation Thanjavur",
+    badge: "Free Consultation",
+    title: "Free Interior Design Consultation in Thanjavur",
+    description:
+      "Book a free interior design consultation in Thanjavur with our senior designers. Share your floor plan, explore material samples, and get an initial budget estimate with zero obligation.",
+    highlights: [
+      "One-on-one session at our Nanjikottai studio or on-site",
+      "Floor-plan review, layout ideas & material guidance",
+      "Zero-obligation 3D quotation tailored to your home",
+    ],
+    images: [
+      { src: living1, alt: "Free interior design consultation in Thanjavur", portrait: false },
+      { src: kitchen1, alt: "Custom kitchen layout consultation", portrait: false },
+      { src: dining1, alt: "Dining space planning consultation", portrait: false },
+    ],
+    seoTitle: "Free Interior Design Consultation Thanjavur | Kolorstones",
+    seoDescription:
+      "Book a free interior design consultation in Thanjavur with Kolorstones Home Interiors. Get floor-plan ideas and a custom quote.",
+  },
+  {
+    slug: "interior-design-quotation-thanjavur",
+    keyword: "interior design quotation Thanjavur",
+    badge: "Itemized Quote",
+    title: "Interior Design Quotation in Thanjavur",
+    description:
+      "Receive a detailed, room-by-room interior design quotation in Thanjavur listing plywood grade, laminate/acrylic finishes, hardware brands, and exact dimensions — so you know what you pay for.",
+    highlights: [
+      "Line-by-line specification of carcass, shutters & fittings",
+      "Transparent pricing with milestone-based payment terms",
+      "Fast turnaround within 48 hours of site measurement",
+    ],
+    images: [
+      { src: kitchen13, alt: "Itemized modular kitchen quotation", portrait: false },
+      { src: wardrobe2, alt: "Custom wardrobe quotation", portrait: false },
+      { src: tvunit1, alt: "Living room TV unit quotation", portrait: false },
+    ],
+    seoTitle: "Interior Design Quotation Thanjavur | Kolorstones",
+    seoDescription:
+      "Get a transparent, itemized interior design quotation in Thanjavur from Kolorstones Home Interiors.",
+  },
+  {
+    slug: "interior-design-emi-thanjavur",
+    keyword: "interior design EMI Thanjavur",
+    badge: "Easy Payments",
+    title: "Interior Design EMI Options in Thanjavur",
+    description:
+      "Build your dream home without straining your savings. Ask about our flexible payment milestones and interior design EMI options in Thanjavur for full-home and modular kitchen projects.",
+    highlights: [
+      "Stage-wise milestone payments linked to work progress",
+      "Flexible financing guidance for 2BHK, 3BHK & villa interiors",
+      "Transparent terms with zero hidden processing surprises",
+    ],
+    images: [
+      { src: bedroom8, alt: "Full home bedroom interior with easy payments", portrait: true },
+      { src: kitchen2, alt: "Modular kitchen with flexible payment plan", portrait: false },
+      { src: living3, alt: "Living room interior in Thanjavur", portrait: false },
+    ],
+    seoTitle: "Interior Design EMI Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Explore flexible milestone payments and interior design EMI options in Thanjavur with Kolorstones Home Interiors.",
+  },
+  {
+    slug: "interior-designers-contact-number-thanjavur",
+    keyword: "interior designers contact number Thanjavur",
+    badge: "Get In Touch",
+    title: "Interior Designers Contact in Thanjavur",
+    description:
+      "Reach Kolorstones Home Interiors in Nanjikottai, Thanjavur directly by phone, WhatsApp, or studio visit to schedule your site measurement and discuss your home interior requirements.",
+    highlights: [
+      "Quick response on phone & WhatsApp for site visits",
+      "Studio located in Nanjikottai, Thanjavur, Tamil Nadu",
+      "Serving Thanjavur, Trichy, Kumbakonam & Pattukkottai",
+    ],
+    images: [
+      { src: living2, alt: "Kolorstones Home Interiors Thanjavur", portrait: false },
+      { src: kitchen16, alt: "Custom modular kitchen by Kolorstones", portrait: false },
+      { src: pooja1, alt: "Pooja room interior by Kolorstones", portrait: false },
+    ],
+    seoTitle: "Interior Designers Contact Number Thanjavur | Kolorstones",
+    seoDescription:
+      "Contact Kolorstones Home Interiors in Thanjavur via phone, WhatsApp, or studio visit for a free interior design consultation.",
+  },
+  {
+    slug: "luxury-interior-designers-thanjavur",
+    keyword: "luxury interior designers Thanjavur",
+    badge: "Luxury Living",
+    title: "Luxury Interior Designers in Thanjavur",
+    description:
+      "Our luxury interior designers in Thanjavur craft refined, bespoke residences featuring natural veneers, fluted glass, marble-finish backdrops, island kitchens, and layered architectural lighting.",
+    highlights: [
+      "Curated veneers, PU finishes, quartz & brushed-brass accents",
+      "Bespoke walk-in wardrobes, island kitchens & home bars",
+      "White-glove turnkey execution with dedicated supervision",
+    ],
+    images: [
+      { src: ceiling1, alt: "Luxury false ceiling and lighting", portrait: true },
+      { src: kitchen11, alt: "Luxury island modular kitchen", portrait: false },
+      { src: tvunit4, alt: "Luxury living room TV wall", portrait: false },
+    ],
+    seoTitle: "Luxury Interior Designers Thanjavur | Kolorstones",
+    seoDescription:
+      "Bespoke luxury interior designers in Thanjavur for villas and premium residences by Kolorstones Home Interiors.",
+  },
+  {
+    slug: "modern-interior-design-thanjavur",
+    keyword: "modern interior design Thanjavur",
+    badge: "Contemporary",
+    title: "Modern Interior Design in Thanjavur",
+    description:
+      "Clean lines, clutter-free storage, and warm neutral palettes define our modern interior design in Thanjavur — built for contemporary families who value both style and everyday practicality.",
+    highlights: [
+      "Handleless G-profile kitchens & sleek sliding wardrobes",
+      "Warm cove lighting, fluted panels & floating consoles",
+      "3D visualization to preview every modern detail",
+    ],
+    images: [
+      { src: tvunit2, alt: "Modern living room interior in Thanjavur", portrait: false },
+      { src: kitchen24, alt: "Sleek modern modular kitchen", portrait: false },
+      { src: bedroom9, alt: "Modern bedroom with cove lighting", portrait: false },
+    ],
+    seoTitle: "Modern Interior Design Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Sleek modern interior design in Thanjavur with handleless kitchens, floating TV units, and ambient lighting by Kolorstones.",
+  },
+  {
+    slug: "traditional-south-indian-home-interior",
+    keyword: "traditional South Indian home interior",
+    badge: "Heritage & Warmth",
+    title: "Traditional South Indian Home Interior",
+    description:
+      "Blend cultural warmth with modern convenience through our traditional South Indian home interior designs — featuring teakwood-tone pooja rooms, brass bell accents, jaali partitions, and airy courtyards.",
+    highlights: [
+      "Custom pooja mandirs with CNC jaali & warm backlighting",
+      "Rich teak, walnut & rosewood-inspired laminate/veneer tones",
+      "Vastu-aligned layouts for kitchens, entrances & prayer rooms",
+    ],
+    images: [
+      { src: pooja1, alt: "Traditional South Indian pooja room interior", portrait: false },
+      { src: pooja2, alt: "Wooden mandir with CNC jaali doors", portrait: false },
+      { src: pooja3, alt: "South Indian pooja unit with warm lighting", portrait: false },
+    ],
+    seoTitle: "Traditional South Indian Home Interior | Kolorstones",
+    seoDescription:
+      "Authentic traditional South Indian home interior with custom pooja rooms, teak finishes, and Vastu-friendly layouts by Kolorstones.",
+  },
+  {
+    slug: "interior-designers-in-kumbakonam",
+    keyword: "interior designers in Kumbakonam",
+    badge: "Kumbakonam",
+    title: "Interior Designers in Kumbakonam",
+    description:
+      "Serving homeowners across Kumbakonam from our nearby Thanjavur studio, Kolorstones delivers complete residential interiors, modular kitchens, wardrobes, and pooja rooms with on-site supervision.",
+    highlights: [
+      "Free site visit & measurement anywhere in Kumbakonam",
+      "Factory-finished modular kitchens & wardrobes delivered on time",
+      "10-year warranty on modular woodwork and hardware",
+    ],
+    images: [
+      { src: interior1, alt: "Home interior design in Kumbakonam", portrait: false },
+      { src: kitchen1, alt: "Modular kitchen in Kumbakonam", portrait: false },
+      { src: bedroom5, alt: "Bedroom interior in Kumbakonam", portrait: false },
+    ],
+    seoTitle: "Interior Designers in Kumbakonam | Kolorstones Home Interiors",
+    seoDescription:
+      "Trusted interior designers in Kumbakonam for modular kitchens, wardrobes, pooja rooms, and full home interiors by Kolorstones.",
+  },
+  {
+    slug: "modular-kitchen-in-kumbakonam",
+    keyword: "modular kitchen in Kumbakonam",
+    badge: "Kumbakonam Kitchens",
+    title: "Modular Kitchen in Kumbakonam",
+    description:
+      "Upgrade your Kumbakonam home with a custom modular kitchen built from BWR waterproof plywood, soft-close tandem drawers, and heat-resistant finishes tailored for Indian cooking.",
+    highlights: [
+      "L-shaped, U-shaped, parallel & island kitchen layouts",
+      "BWR waterproof ply & branded soft-close fittings",
+      "Free 3D kitchen design & itemized quote in Kumbakonam",
+    ],
+    images: [
+      { src: kitchen3, alt: "Modular kitchen in Kumbakonam", portrait: false },
+      { src: kitchen5, alt: "Custom modular kitchen with chimney", portrait: false },
+      { src: kitchen10, alt: "Modern modular kitchen cabinets", portrait: false },
+    ],
+    seoTitle: "Modular Kitchen in Kumbakonam | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom modular kitchen in Kumbakonam with BWR waterproof ply, 3D design, and turnkey installation by Kolorstones.",
+  },
 ];
 
 export function getKeywordSeo(slug: string): KeywordSeoEntry | undefined {
