@@ -1145,6 +1145,216 @@ export const KEYWORD_SEO_PAGES: KeywordSeoEntry[] = [
     seoDescription:
       "Design a welcoming foyer and entrance interior in Thanjavur with partitions, shoe racks, and lighting by Kolorstones.",
   },
+  {
+    slug: "1bhk-interior-design-thanjavur",
+    keyword: "1BHK interior design Thanjavur",
+    badge: "1BHK Packages",
+    title: "1BHK Interior Design in Thanjavur",
+    description:
+      "Maximize every square foot of your compact home with our 1BHK interior design in Thanjavur — combining a space-saving modular kitchen, sliding wardrobe, TV console, and bright finishes.",
+    highlights: [
+      "Complete 1BHK package covering kitchen, bedroom & living",
+      "Smart vertical storage & multipurpose furniture",
+      "Budget-friendly transparent pricing with fast handover",
+    ],
+    images: [
+      { src: kitchen12, alt: "Compact 1BHK modular kitchen in Thanjavur", portrait: false },
+      { src: bedroom3, alt: "1BHK bedroom with sliding wardrobe", portrait: false },
+      { src: tvunit1, alt: "Compact living room TV unit", portrait: false },
+    ],
+    seoTitle: "1BHK Interior Design Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Smart, budget-friendly 1BHK interior design in Thanjavur with modular kitchen, wardrobe & living room setup by Kolorstones.",
+  },
+  {
+    slug: "2bhk-interior-design-thanjavur",
+    keyword: "2BHK interior design Thanjavur",
+    badge: "2BHK Packages",
+    title: "2BHK Interior Design in Thanjavur",
+    description:
+      "Our 2BHK interior design in Thanjavur gives families a cohesive, clutter-free home — with an ergonomic modular kitchen, two custom bedroom wardrobes, TV unit, pooja mandir, and false ceiling.",
+    highlights: [
+      "End-to-end design for kitchen, 2 bedrooms, living & dining",
+      "Coordinated color palette and BWR waterproof plywood",
+      "Clear 45-day execution timeline with site supervision",
+    ],
+    images: [
+      { src: living1, alt: "2BHK living room interior in Thanjavur", portrait: false },
+      { src: kitchen1, alt: "2BHK L-shaped modular kitchen", portrait: false },
+      { src: bedroom5, alt: "2BHK master bedroom interior", portrait: false },
+    ],
+    seoTitle: "2BHK Interior Design Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Complete 2BHK interior design in Thanjavur covering modular kitchen, wardrobes, TV unit, and false ceiling by Kolorstones.",
+  },
+  {
+    slug: "3bhk-interior-design-thanjavur",
+    keyword: "3BHK interior design Thanjavur",
+    badge: "3BHK Packages",
+    title: "3BHK Interior Design in Thanjavur",
+    description:
+      "Elevate your spacious apartment or independent home with our 3BHK interior design in Thanjavur — featuring three bespoke bedrooms, an island or L-shaped kitchen, crockery unit, and ambient false ceilings.",
+    highlights: [
+      "Master suite, guest bedroom & kids/study room customization",
+      "Dedicated dining crockery unit, pooja room & foyer styling",
+      "10-year warranty on modular woodwork and branded hardware",
+    ],
+    images: [
+      { src: bedroom8, alt: "3BHK master bedroom suite in Thanjavur", portrait: true },
+      { src: kitchen11, alt: "3BHK spacious modular kitchen", portrait: false },
+      { src: dining1, alt: "3BHK dining and living space", portrait: false },
+    ],
+    seoTitle: "3BHK Interior Design Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Luxury and functional 3BHK interior design in Thanjavur tailored for families by Kolorstones Home Interiors.",
+  },
+  {
+    slug: "villa-interior-designers-thanjavur",
+    keyword: "villa interior designers Thanjavur",
+    badge: "Luxury Villas",
+    title: "Villa Interior Designers in Thanjavur",
+    description:
+      "Our villa interior designers in Thanjavur craft bespoke, architectural interiors for duplexes and independent villas — uniting double-height living spaces, island kitchens, walk-in wardrobes, and traditional pooja rooms.",
+    highlights: [
+      "Custom 3D concepts for duplexes & independent villas",
+      "Premium veneers, fluted paneling, quartz & ambient lighting",
+      "Dedicated project management from civil tweaks to handover",
+    ],
+    images: [
+      { src: ceiling1, alt: "Villa false ceiling with cove lighting", portrait: true },
+      { src: kitchen2, alt: "Villa island modular kitchen", portrait: false },
+      { src: living3, alt: "Spacious villa living room interior", portrait: false },
+    ],
+    seoTitle: "Villa Interior Designers Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Experienced villa interior designers in Thanjavur for duplexes and independent homes. Custom 3D design & turnkey execution.",
+  },
+  {
+    slug: "apartment-interior-designers-thanjavur",
+    keyword: "apartment interior designers Thanjavur",
+    badge: "Apartment Experts",
+    title: "Apartment Interior Designers in Thanjavur",
+    description:
+      "Working within society guidelines and compact layouts, our apartment interior designers in Thanjavur deliver noise-free factory-finished installations, smart storage, and airy modern aesthetics.",
+    highlights: [
+      "Pre-fabricated modular units for fast, clean apartment fit-out",
+      "Space-saving sliding wardrobes & utility-balcony storage",
+      "Strict adherence to apartment association work hours",
+    ],
+    images: [
+      { src: interior1, alt: "Apartment living and dining interior", portrait: false },
+      { src: kitchen10, alt: "Apartment modular kitchen", portrait: false },
+      { src: bedroom6, alt: "Apartment bedroom with wardrobe", portrait: false },
+    ],
+    seoTitle: "Apartment Interior Designers Thanjavur | Kolorstones",
+    seoDescription:
+      "Trusted apartment interior designers in Thanjavur for 1BHK, 2BHK, and 3BHK flats with fast, clean modular installation.",
+  },
+  {
+    slug: "full-home-interior-thanjavur",
+    keyword: "full home interior Thanjavur",
+    badge: "Complete Home",
+    title: "Full Home Interior in Thanjavur",
+    description:
+      "Get a cohesive, move-in-ready home with our full home interior in Thanjavur — covering living, dining, kitchen, bedrooms, pooja room, false ceiling, and painting under one transparent contract.",
+    highlights: [
+      "Unified design language across every room in your home",
+      "Single-window execution for woodwork, ceiling & lighting",
+      "Itemized quotation with milestone-based payment schedule",
+    ],
+    images: [
+      { src: living2, alt: "Full home living and dining interior", portrait: false },
+      { src: kitchen5, alt: "Full home modular kitchen", portrait: false },
+      { src: bedroom9, alt: "Full home bedroom design", portrait: false },
+    ],
+    seoTitle: "Full Home Interior in Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Complete full home interior in Thanjavur from 3D concept to final handover. Transparent pricing & 10-year warranty by Kolorstones.",
+  },
+  {
+    slug: "turnkey-interior-contractors-thanjavur",
+    keyword: "turnkey interior contractors Thanjavur",
+    badge: "Turnkey Execution",
+    title: "Turnkey Interior Contractors in Thanjavur",
+    description:
+      "As turnkey interior contractors in Thanjavur, we take complete responsibility for design, material procurement, carpentry, electrical, false ceiling, and final deep cleaning — so you simply walk in.",
+    highlights: [
+      "Zero contractor coordination headaches for homeowners",
+      "Weekly photo/video progress updates from the site",
+      "Guaranteed quality checks before final key handover",
+    ],
+    images: [
+      { src: tvunit4, alt: "Turnkey living room execution in Thanjavur", portrait: false },
+      { src: kitchen16, alt: "Turnkey modular kitchen installation", portrait: false },
+      { src: wardrobe4, alt: "Turnkey wardrobe installation", portrait: false },
+    ],
+    seoTitle: "Turnkey Interior Contractors Thanjavur | Kolorstones",
+    seoDescription:
+      "Reliable turnkey interior contractors in Thanjavur handling 3D design, woodwork, ceiling, electrical & handover under one roof.",
+  },
+  {
+    slug: "new-house-interior-design-thanjavur",
+    keyword: "new house interior design Thanjavur",
+    badge: "New Home",
+    title: "New House Interior Design in Thanjavur",
+    description:
+      "Just got the keys to your new home? Our new house interior design in Thanjavur helps you plan electrical points, false ceilings, modular kitchens, and wardrobes before you move in.",
+    highlights: [
+      "Ideal to start during plastering/tiling or right after handover",
+      "Vastu-friendly pooja room & kitchen placement support",
+      "Move-in-ready execution aligned with your housewarming date",
+    ],
+    images: [
+      { src: pooja1, alt: "New house pooja room interior in Thanjavur", portrait: false },
+      { src: kitchen19, alt: "New house modular kitchen", portrait: false },
+      { src: bedroom11, alt: "New house master bedroom", portrait: false },
+    ],
+    seoTitle: "New House Interior Design Thanjavur | Kolorstones",
+    seoDescription:
+      "Planning new house interior design in Thanjavur? Book a free site visit and 3D consultation with Kolorstones Home Interiors.",
+  },
+  {
+    slug: "home-renovation-thanjavur",
+    keyword: "home renovation Thanjavur",
+    badge: "Makeover",
+    title: "Home Renovation in Thanjavur",
+    description:
+      "Breathe new life into your existing property with our home renovation in Thanjavur — upgrading outdated kitchens, worn-out wardrobes, ceilings, and wall finishes into a fresh, modern home.",
+    highlights: [
+      "Dismantling of old woodwork & civil/electrical upgrades",
+      "Modern BWR ply modular replacements & fresh wall paneling",
+      "Phased execution to minimize disruption for your family",
+    ],
+    images: [
+      { src: kitchen5, alt: "Renovated kitchen interior in Thanjavur", portrait: false },
+      { src: tvunit2, alt: "Renovated living room TV wall", portrait: false },
+      { src: bedroom7, alt: "Renovated bedroom interior", portrait: false },
+    ],
+    seoTitle: "Home Renovation in Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Complete home renovation in Thanjavur for kitchens, bedrooms, living rooms, and false ceilings by Kolorstones.",
+  },
+  {
+    slug: "office-interior-designers-thanjavur",
+    keyword: "office interior designers Thanjavur",
+    badge: "Commercial",
+    title: "Office Interior Designers in Thanjavur",
+    description:
+      "Create a productive, brand-forward workspace with our office interior designers in Thanjavur — designing reception desks, workstations, conference rooms, and acoustic partitions.",
+    highlights: [
+      "Ergonomic workstations, executive cabins & reception areas",
+      "Concealed data/power cabling & glare-free office lighting",
+      "Fast commercial execution to get your team operational",
+    ],
+    images: [
+      { src: study4, alt: "Modern office workstation interior in Thanjavur", portrait: false },
+      { src: tvunit5, alt: "Executive cabin & display wall", portrait: false },
+      { src: ceiling2, alt: "Commercial false ceiling & lighting", portrait: false },
+    ],
+    seoTitle: "Office Interior Designers Thanjavur | Kolorstones",
+    seoDescription:
+      "Professional office interior designers in Thanjavur for workstations, cabins, reception areas, and commercial spaces.",
+  },
 ];
 
 export function getKeywordSeo(slug: string): KeywordSeoEntry | undefined {
