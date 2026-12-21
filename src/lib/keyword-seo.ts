@@ -1985,6 +1985,216 @@ export const KEYWORD_SEO_PAGES: KeywordSeoEntry[] = [
     seoDescription:
       "Custom modular kitchen in Mayiladuthurai with BWR waterproof ply, 3D design, and turnkey execution by Kolorstones.",
   },
+  {
+    slug: "thanjavur-interior-designer-tamil",
+    keyword: "தஞ்சாவூர் இன்டீரியர் டிசைனர்",
+    badge: "தஞ்சாவூர் ஸ்டுடியோ",
+    title: "தஞ்சாவூர் இன்டீரியர் டிசைனர் (Thanjavur Interior Designer)",
+    description:
+      "தஞ்சாவூர் மற்றும் டெல்டா பகுதிகளில் உங்கள் வீடு மற்றும் அலுவலகத்தை அழகாகவும் நீடித்துழைக்கும் வகையிலும் வடிவமைக்கும் Kolorstones Home Interiors. 3D டிசைன் முதல் இறுதி ஒப்படைப்பு வரை முழுமையான சேவை.",
+    highlights: [
+      "1BHK, 2BHK, 3BHK வீடுகள் மற்றும் வில்லாக்களுக்கான 3D இன்டீரியர் டிசைன்",
+      "BWR வாட்டர்ப்ரூஃப் பிளைவுட் மற்றும் பிராண்டட் சாஃப்ட்-க்ளோஸ் ஹார்டுவேர்",
+      "தெளிவான விலைப்பட்டியல் மற்றும் 10 ஆண்டு வாரண்டி",
+    ],
+    images: [
+      { src: interior1, alt: "தஞ்சாவூர் வீட்டு இன்டீரியர் டிசைன்", portrait: false },
+      { src: kitchen1, alt: "தஞ்சாவூர் மாடுலர் கிச்சன்", portrait: false },
+      { src: bedroom5, alt: "பெட்ரூம் இன்டீரியர் தஞ்சாவூர்", portrait: false },
+    ],
+    seoTitle: "தஞ்சாவூர் இன்டீரியர் டிசைனர் | Kolorstones Home Interiors",
+    seoDescription:
+      "தஞ்சாவூரில் சிறந்த இன்டீரியர் டிசைனர் - மாடுலர் கிச்சன், வார்ட்ரோப், பூஜை அறை மற்றும் முழு வீட்டு இன்டீரியர் சேவைகள்.",
+  },
+  {
+    slug: "thanjavur-modular-kitchen-tamil",
+    keyword: "தஞ்சாவூர் மாடுலர் கிச்சன்",
+    badge: "மாடுலர் கிச்சன்",
+    title: "தஞ்சாவூர் மாடுலர் கிச்சன் (Thanjavur Modular Kitchen)",
+    description:
+      "இந்திய சமையலுக்கு ஏற்றவாறு நீர்ப்புகா BWR பிளைவுட், சாஃப்ட்-க்ளோஸ் டிராயர்கள் மற்றும் நவீன சிம்னி-ஹாப் வசதியுடன் கூடிய தஞ்சாவூர் மாடுலர் கிச்சன்.",
+    highlights: [
+      "L-shaped, U-shaped, Parallel மற்றும் Island கிச்சன் டிசைன்கள்",
+      "BWR வாட்டர்ப்ரூஃப் பிளைவுட் & HDHMR ஷட்டர்கள்",
+      "இலவச சைட் விசிட் மற்றும் 3D கிச்சன் டிசைன்",
+    ],
+    images: [
+      { src: kitchen2, alt: "தஞ்சாவூர் மாடுலர் கிச்சன் டிசைன்", portrait: false },
+      { src: kitchen3, alt: "நவீன L-shaped மாடுலர் கிச்சன்", portrait: false },
+      { src: kitchen10, alt: "மாடுலர் கிச்சன் கேபினெட்கள்", portrait: false },
+    ],
+    seoTitle: "தஞ்சாவூர் மாடுலர் கிச்சன் | Kolorstones Home Interiors",
+    seoDescription:
+      "தஞ்சாவூரில் நீடித்துழைக்கும் மாடுலர் கிச்சன் - BWR பிளைவுட், 3D டிசைன் மற்றும் 10 ஆண்டு வாரண்டி.",
+  },
+  {
+    slug: "modular-kitchen-price-tamil",
+    keyword: "மாடுலர் கிச்சன் விலை",
+    badge: "விலை விவரம்",
+    title: "மாடுலர் கிச்சன் விலை (Modular Kitchen Price)",
+    description:
+      "உங்கள் சமையலறை அளவு, பிளைவுட் தரம் மற்றும் லேமினேட்/அக்ரிலிக் ஃபினிஷ் அடிப்படையில் வெளிப்படையான மாடுலர் கிச்சன் விலை விவரத்தை பெறுங்கள்.",
+    highlights: [
+      "மறைமுக கட்டணங்கள் இல்லாத தெளிவான விலைப்பட்டியல்",
+      "பட்ஜெட் முதல் பிரீமியம் வரை பல மெட்டீரியல் தேர்வுகள்",
+      "இலவச அளவீடு மற்றும் 3D மதிப்பீடு",
+    ],
+    images: [
+      { src: kitchen8, alt: "மாடுலர் கிச்சன் விலை உதாரணம்", portrait: false },
+      { src: kitchen13, alt: "சதுர அடி அடிப்படையிலான கிச்சன்", portrait: false },
+      { src: kitchen28, alt: "பட்ஜெட் மாடுலர் கிச்சன்", portrait: false },
+    ],
+    seoTitle: "மாடுலர் கிச்சன் விலை | Kolorstones Home Interiors Thanjavur",
+    seoDescription:
+      "தஞ்சாவூரில் மாடுலர் கிச்சன் விலை மற்றும் இலவச 3D மதிப்பீட்டை Kolorstones Home Interiors-இடம் பெறுங்கள்.",
+  },
+  {
+    slug: "veettu-interior-design-tamil",
+    keyword: "வீட்டு இன்டீரியர் டிசைன்",
+    badge: "வீட்டு இன்டீரியர்",
+    title: "வீட்டு இன்டீரியர் டிசைன் (Home Interior Design)",
+    description:
+      "லிவிங் ரூம், சமையலறை, படுக்கையறை, பூஜை அறை மற்றும் ஃபால்ஸ் சீலிங் என உங்கள் முழு வீட்டையும் அழகாகவும் வசதியாகவும் மாற்றும் வீட்டு இன்டீரியர் டிசைன்.",
+    highlights: [
+      "முழு வீட்டுக்குமான ஒருங்கிணைந்த வண்ணம் மற்றும் டிசைன்",
+      "தரமான மரம், பிளைவுட் மற்றும் பிராண்டட் ஃபிட்டிங்ஸ்",
+      "குறிப்பிட்ட காலத்திற்குள் சுத்தமான ஒப்படைப்பு",
+    ],
+    images: [
+      { src: living1, alt: "வீட்டு லிவிங் ரூம் இன்டீரியர்", portrait: false },
+      { src: dining1, alt: "வீட்டு டைனிங் ரூம் டிசைன்", portrait: false },
+      { src: bedroom8, alt: "வீட்டு படுக்கையறை இன்டீரியர்", portrait: true },
+    ],
+    seoTitle: "வீட்டு இன்டீரியர் டிசைன் | Kolorstones Home Interiors",
+    seoDescription:
+      "உங்கள் வீட்டிற்கு ஏற்ற நவீன வீட்டு இன்டீரியர் டிசைன் சேவைகள் - தஞ்சாவூர் Kolorstones Home Interiors.",
+  },
+  {
+    slug: "pooja-arai-design-tamil",
+    keyword: "பூஜை அறை டிசைன்",
+    badge: "பூஜை அறை",
+    title: "பூஜை அறை டிசைன் (Pooja Room Design)",
+    description:
+      "CNC ஜாலி கதவுகள், ஓம் பேக்லிட் பேனல், பித்தளை மணி அலங்காரம் மற்றும் பூஜை பொருட்களுக்கான டிராயர்களுடன் கூடிய பாரம்பரிய மற்றும் நவீன பூஜை அறை டிசைன்.",
+    highlights: [
+      "வாஸ்து முறைப்படி தனி பூஜை அறை மற்றும் மந்திர் யூனிட்கள்",
+      "தேக்கு மற்றும் வால்நட் ஃபினிஷ் CNC ஜாலி கதவுகள்",
+      "விளக்கு மற்றும் பூஜை பொருட்களுக்கான மறைக்கப்பட்ட சேமிப்பு",
+    ],
+    images: [
+      { src: pooja1, alt: "பூஜை அறை டிசைன் தஞ்சாவூர்", portrait: false },
+      { src: pooja2, alt: "CNC ஜாலி பூஜை மந்திர்", portrait: false },
+      { src: pooja3, alt: "நவீன பூஜை அறை அலங்காரம்", portrait: false },
+    ],
+    seoTitle: "பூஜை அறை டிசைன் | Kolorstones Home Interiors Thanjavur",
+    seoDescription:
+      "பாரம்பரிய மற்றும் நவீன பூஜை அறை டிசைன் - CNC ஜாலி கதவுகள் மற்றும் தேக்கு ஃபினிஷ் உடன் Kolorstones.",
+  },
+  {
+    slug: "kuraintha-selavil-interior-design-tamil",
+    keyword: "குறைந்த செலவில் இன்டீரியர் டிசைன்",
+    badge: "பட்ஜெட் இன்டீரியர்",
+    title: "குறைந்த செலவில் இன்டீரியர் டிசைன் (Budget Interior Design)",
+    description:
+      "தரத்தில் சமரசம் இல்லாமல் உங்கள் பட்ஜெட்டிற்குள் வீட்டை அழகுபடுத்தும் குறைந்த செலவில் இன்டீரியர் டிசைன் பேக்கேஜ்கள்.",
+    highlights: [
+      "1BHK மற்றும் 2BHK வீடுகளுக்கான சிக்கனமான பேக்கேஜ்கள்",
+      "நீடித்துழைக்கும் BWR பிளைவுட் மற்றும் லேமினேட் ஃபினிஷ்",
+      "தெளிவான விலை மற்றும் மறைமுக செலவுகள் இல்லை",
+    ],
+    images: [
+      { src: kitchen29, alt: "குறைந்த செலவில் மாடுலர் கிச்சன்", portrait: false },
+      { src: bedroom2, alt: "பட்ஜெட் பெட்ரூம் வார்ட்ரோப்", portrait: false },
+      { src: tvunit3, alt: "எளிமையான டிவி யூனிட் டிசைன்", portrait: false },
+    ],
+    seoTitle: "குறைந்த செலவில் இன்டீரியர் டிசைன் | Kolorstones",
+    seoDescription:
+      "தஞ்சாவூரில் குறைந்த செலவில் தரமான வீட்டு இன்டீரியர் டிசைன் மற்றும் மாடுலர் கிச்சன் சேவைகள்.",
+  },
+  {
+    slug: "bedroom-wardrobe-design-tamil",
+    keyword: "பெட்ரூம் வார்ட்ரோப் டிசைன்",
+    badge: "வார்ட்ரோப்",
+    title: "பெட்ரூம் வார்ட்ரோப் டிசைன் (Bedroom Wardrobe Design)",
+    description:
+      "இடத்தை மிச்சப்படுத்தும் ஸ்லைடிங் வார்ட்ரோப், லாஃப்ட் ஸ்டோரேஜ், கண்ணாடி கதவுகள் மற்றும் உள்ளமைக்கப்பட்ட டிரஸ்ஸிங் யூனிட்டுடன் கூடிய பெட்ரூம் வார்ட்ரோப் டிசைன்.",
+    highlights: [
+      "ஸ்லைடிங் மற்றும் ஹிஞ்ச்டு வார்ட்ரோப் வகைகள்",
+      "லாஃப்ட் வரை முழு உயர சேமிப்பு வசதி",
+      "உள்ளமைக்கப்பட்ட லாக்கர், டிராயர் மற்றும் ஹேங்கர் வசதி",
+    ],
+    images: [
+      { src: wardrobe1, alt: "பெட்ரூம் வார்ட்ரோப் டிசைன்", portrait: false },
+      { src: wardrobe2, alt: "லாஃப்ட் உடன் கூடிய வார்ட்ரோப்", portrait: false },
+      { src: wardrobe4, alt: "நவீன மாடுலர் வார்ட்ரோப்", portrait: false },
+    ],
+    seoTitle: "பெட்ரூம் வார்ட்ரோப் டிசைன் | Kolorstones Home Interiors",
+    seoDescription:
+      "தஞ்சாவூரில் நவீன பெட்ரூம் வார்ட்ரோப் மற்றும் ஸ்லைடிங் வார்ட்ரோப் டிசைன் சேவைகள்.",
+  },
+  {
+    slug: "kitchen-cabinet-thanjavur-tamil",
+    keyword: "கிச்சன் கேபினெட் தஞ்சாவூர்",
+    badge: "கிச்சன் கேபினெட்",
+    title: "கிச்சன் கேபினெட் தஞ்சாவூர் (Kitchen Cabinet Thanjavur)",
+    description:
+      "ஈரப்பதம் மற்றும் கரையான் எதிர்ப்பு BWR பிளைவுட், சாஃப்ட்-க்ளோஸ் ஹிஞ்சுகள் மற்றும் அழகான லேமினேட்/கிளாஸ் ஷட்டர்களுடன் கூடிய கிச்சன் கேபினெட் தஞ்சாவூர்.",
+    highlights: [
+      "நீர்ப்புகா BWR பிளைவுட் மற்றும் பிராண்டட் ஹார்டுவேர்",
+      "டல்லி யூனிட், கார்னர் கரோசல் மற்றும் கிராக்கரி கேபினெட்",
+      "10 ஆண்டு வாரண்டி மற்றும் சுத்தமான பொருத்துதல்",
+    ],
+    images: [
+      { src: kitchen4, alt: "கிச்சன் கேபினெட் தஞ்சாவூர்", portrait: false },
+      { src: kitchen9, alt: "கிளாஸ் ஷட்டர் கிச்சன் கேபினெட்", portrait: false },
+      { src: kitchen16, alt: "மாடுலர் கிச்சன் கேபினெட்கள்", portrait: false },
+    ],
+    seoTitle: "கிச்சன் கேபினெட் தஞ்சாவூர் | Kolorstones Home Interiors",
+    seoDescription:
+      "தஞ்சாவூரில் தரமான BWR பிளைவுட் கிச்சன் கேபினெட் மற்றும் மாடுலர் சமையலறை வடிவமைப்பு.",
+  },
+  {
+    slug: "kolorstones-home-interiors",
+    keyword: "Kolorstones Home Interiors",
+    badge: "About Studio",
+    title: "Kolorstones Home Interiors",
+    description:
+      "Kolorstones Home Interiors is a full-service interior design and turnkey execution studio based in Nanjikottai, Thanjavur — crafting residential homes, modular kitchens, and commercial spaces across Tamil Nadu.",
+    highlights: [
+      "150+ residential & commercial projects delivered",
+      "In-house 3D design, factory-finished woodwork & site supervision",
+      "Serving Thanjavur, Trichy, Kumbakonam, Pattukkottai & nearby towns",
+    ],
+    images: [
+      { src: interior1, alt: "Kolorstones Home Interiors portfolio", portrait: false },
+      { src: kitchen11, alt: "Modular kitchen by Kolorstones Home Interiors", portrait: false },
+      { src: ceiling1, alt: "Designer ceiling by Kolorstones Home Interiors", portrait: true },
+    ],
+    seoTitle: "Kolorstones Home Interiors | Thanjavur, Trichy & Kumbakonam",
+    seoDescription:
+      "Kolorstones Home Interiors — custom 3D interior design, modular kitchens, wardrobes, and turnkey execution in Thanjavur.",
+  },
+  {
+    slug: "kolorstones-interior-thanjavur",
+    keyword: "Kolorstones interior Thanjavur",
+    badge: "Thanjavur Studio",
+    title: "Kolorstones Interior Thanjavur",
+    description:
+      "Visit Kolorstones Interior in Nanjikottai, Thanjavur for a free design consultation, material selection, and itemized 3D quotation for your new home or renovation.",
+    highlights: [
+      "Studio in Nanjikottai, Thanjavur, Tamil Nadu",
+      "Complete 1BHK, 2BHK, 3BHK & villa turnkey execution",
+      "10-year warranty on modular woodwork and fittings",
+    ],
+    images: [
+      { src: living2, alt: "Kolorstones interior Thanjavur living room", portrait: false },
+      { src: kitchen1, alt: "Kolorstones interior Thanjavur modular kitchen", portrait: false },
+      { src: pooja1, alt: "Kolorstones interior Thanjavur pooja room", portrait: false },
+    ],
+    seoTitle: "Kolorstones Interior Thanjavur | Home & Commercial Interiors",
+    seoDescription:
+      "Kolorstones Interior Thanjavur — book a free site visit and 3D interior design consultation at our Nanjikottai studio.",
+  },
 ];
 
 export function getKeywordSeo(slug: string): KeywordSeoEntry | undefined {
