@@ -51,8 +51,23 @@ import dining2 from "@/assets/seo-gallery/dining2.png";
 import dining3 from "@/assets/seo-gallery/dining3.jpeg";
 import ceiling1 from "@/assets/seo-gallery/ceiling1.jpeg";
 import ceiling2 from "@/assets/seo-gallery/ceiling2.jpeg";
+import ceiling3 from "@/assets/seo-gallery/ceiling3.jpeg";
 import dressing1 from "@/assets/seo-gallery/dressing1.jpeg";
 import dressing2 from "@/assets/seo-gallery/dressing2.jpeg";
+import wardrobe1 from "@/assets/seo-gallery/wardrobe1.png";
+import wardrobe2 from "@/assets/seo-gallery/wardrobe2.png";
+import wardrobe3 from "@/assets/seo-gallery/wardrobe3.png";
+import wardrobe4 from "@/assets/seo-gallery/wardrobe4.png";
+import tvunit1 from "@/assets/seo-gallery/tvunit1.png";
+import tvunit2 from "@/assets/seo-gallery/tvunit2.png";
+import tvunit3 from "@/assets/seo-gallery/tvunit3.png";
+import tvunit4 from "@/assets/seo-gallery/tvunit4.png";
+import pooja1 from "@/assets/seo-gallery/pooja1.jpeg";
+import pooja2 from "@/assets/seo-gallery/pooja2.png";
+import pooja3 from "@/assets/seo-gallery/pooja3.png";
+import living1 from "@/assets/seo-gallery/living1.png";
+import living2 from "@/assets/seo-gallery/living2.jpeg";
+import living3 from "@/assets/seo-gallery/living3.jpeg";
 
 export interface KeywordSeoImage {
   src: string | StaticImageData;
@@ -702,6 +717,216 @@ export const KEYWORD_SEO_PAGES: KeywordSeoEntry[] = [
     seoTitle: "Kitchen Interior Designers Thanjavur | Kolorstones Home Interiors",
     seoDescription:
       "Hire experienced kitchen interior designers in Thanjavur for custom 3D layouts, modular cabinets, and turnkey execution.",
+  },
+  {
+    slug: "bedroom-interior-design-thanjavur",
+    keyword: "bedroom interior design Thanjavur",
+    badge: "Bedroom Suites",
+    title: "Bedroom Interior Design in Thanjavur",
+    description:
+      "Create a calm, restful sanctuary with our bedroom interior design in Thanjavur — combining upholstered headboards, floor-to-ceiling wardrobes, warm cove lighting, and custom study or dressing nooks.",
+    highlights: [
+      "Master, guest & kids bedroom layouts tailored to your room size",
+      "Integrated wardrobe, dressing mirror & bedside storage",
+      "Soft ambient lighting & acoustic-friendly wall paneling",
+    ],
+    images: [
+      { src: bedroom8, alt: "Master bedroom interior design in Thanjavur", portrait: true },
+      { src: bedroom5, alt: "Modern bedroom with headboard & lighting", portrait: false },
+      { src: bedroom9, alt: "Contemporary bedroom suite", portrait: false },
+    ],
+    seoTitle: "Bedroom Interior Design Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom bedroom interior design in Thanjavur with wardrobes, false ceilings, and cozy lighting by Kolorstones Home Interiors.",
+  },
+  {
+    slug: "wardrobe-designers-in-thanjavur",
+    keyword: "wardrobe designers in Thanjavur",
+    badge: "Custom Wardrobes",
+    title: "Wardrobe Designers in Thanjavur",
+    description:
+      "Our wardrobe designers in Thanjavur craft floor-to-ceiling hinged, sliding, and walk-in wardrobes with loft storage, internal organizers, and mirror or fluted-glass shutters.",
+    highlights: [
+      "Custom internal layouts with hanging rods, drawers & locker units",
+      "Hinged, sliding & corner-L wardrobe configurations",
+      "BWR ply & HDHMR shutters in matte, gloss, or woodgrain",
+    ],
+    images: [
+      { src: wardrobe1, alt: "Custom wardrobe design in Thanjavur", portrait: false },
+      { src: wardrobe2, alt: "Floor-to-ceiling modular wardrobe", portrait: false },
+      { src: wardrobe3, alt: "Modern wardrobe with loft storage", portrait: false },
+    ],
+    seoTitle: "Wardrobe Designers in Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Hire expert wardrobe designers in Thanjavur for custom hinged, sliding, and loft wardrobes by Kolorstones.",
+  },
+  {
+    slug: "sliding-wardrobe-thanjavur",
+    keyword: "sliding wardrobe Thanjavur",
+    badge: "Space Saving",
+    title: "Sliding Wardrobe in Thanjavur",
+    description:
+      "Save floor space in compact bedrooms with a sleek sliding wardrobe in Thanjavur — engineered with heavy-duty soft-close tracks, full-length mirrors, and seamless loft shutters.",
+    highlights: [
+      "Zero door-swing clearance needed for tight bedroom walkways",
+      "Smooth, silent soft-close sliding channels",
+      "Laminate, lacquered glass & mirror shutter combinations",
+    ],
+    images: [
+      { src: wardrobe4, alt: "Sliding wardrobe in Thanjavur", portrait: false },
+      { src: bedroom3, alt: "Bedroom with space-saving wardrobe", portrait: false },
+      { src: bedroom6, alt: "Modern wardrobe with mirror shutter", portrait: false },
+    ],
+    seoTitle: "Sliding Wardrobe in Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom sliding wardrobe in Thanjavur with soft-close tracks, mirror shutters, and loft storage by Kolorstones.",
+  },
+  {
+    slug: "modular-wardrobe-price-thanjavur",
+    keyword: "modular wardrobe price Thanjavur",
+    badge: "Transparent Pricing",
+    title: "Modular Wardrobe Price in Thanjavur",
+    description:
+      "Get a clear modular wardrobe price in Thanjavur based on your exact wall dimensions, shutter finish, and internal accessories — with itemized quotes and zero hidden costs.",
+    highlights: [
+      "Clear per-sq-ft pricing for 2-door, 3-door & 4-door wardrobes",
+      "Flexible options across laminate, acrylic & glass finishes",
+      "Free measurement and 3D wardrobe elevation in Thanjavur",
+    ],
+    images: [
+      { src: wardrobe2, alt: "Modular wardrobe pricing example", portrait: false },
+      { src: wardrobe4, alt: "4-door modular wardrobe with loft", portrait: false },
+      { src: bedroom10, alt: "Custom bedroom wardrobe unit", portrait: false },
+    ],
+    seoTitle: "Modular Wardrobe Price Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Check transparent modular wardrobe price in Thanjavur. Get a free 3D design and itemized quote from Kolorstones.",
+  },
+  {
+    slug: "tv-unit-designers-thanjavur",
+    keyword: "TV unit designers Thanjavur",
+    badge: "Living Room Focal",
+    title: "TV Unit Designers in Thanjavur",
+    description:
+      "Make your living room stand out with our TV unit designers in Thanjavur — featuring fluted wood panels, marble-finish backdrops, concealed wiring, and floating console storage.",
+    highlights: [
+      "Concealed cable management for set-top boxes & soundbars",
+      "Fluted panels, backlit marble & open display niches",
+      "Custom-sized for 43-inch to 75-inch+ smart TVs",
+    ],
+    images: [
+      { src: tvunit1, alt: "Modern TV unit design in Thanjavur", portrait: false },
+      { src: tvunit2, alt: "Fluted panel TV unit with cove lighting", portrait: false },
+      { src: tvunit3, alt: "Floating TV console and display shelves", portrait: false },
+    ],
+    seoTitle: "TV Unit Designers Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom TV unit designers in Thanjavur for modern living rooms. Fluted panels, concealed wiring & 3D design by Kolorstones.",
+  },
+  {
+    slug: "false-ceiling-work-in-thanjavur",
+    keyword: "false ceiling work in Thanjavur",
+    badge: "Ceiling & Lighting",
+    title: "False Ceiling Work in Thanjavur",
+    description:
+      "Transform your rooms from above with precision false ceiling work in Thanjavur — combining clean gypsum levels, warm LED cove lighting, recessed spotlights, and fan/chandelier points.",
+    highlights: [
+      "Saint-Gobain gypsum boards & rust-proof GI framing",
+      "Warm cove lighting, profile strips & recessed downlights",
+      "Clean, crack-free finish with complete electrical coordination",
+    ],
+    images: [
+      { src: ceiling1, alt: "False ceiling work in Thanjavur", portrait: true },
+      { src: ceiling2, alt: "Living room false ceiling with cove lights", portrait: false },
+      { src: ceiling3, alt: "Modern gypsum false ceiling design", portrait: false },
+    ],
+    seoTitle: "False Ceiling Work in Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Expert false ceiling work in Thanjavur with gypsum boards, LED cove lighting, and turnkey execution by Kolorstones.",
+  },
+  {
+    slug: "gypsum-false-ceiling-thanjavur",
+    keyword: "gypsum false ceiling Thanjavur",
+    badge: "Gypsum Specialists",
+    title: "Gypsum False Ceiling in Thanjavur",
+    description:
+      "Our gypsum false ceiling in Thanjavur delivers smooth, seamless surfaces, thermal comfort, and concealed wiring for living rooms, bedrooms, and commercial spaces.",
+    highlights: [
+      "Branded gypsum boards for durability and smooth paint finish",
+      "Custom single-step, multi-level & peripheral cove designs",
+      "Fast installation with minimal mess and clean handover",
+    ],
+    images: [
+      { src: ceiling2, alt: "Gypsum false ceiling in Thanjavur", portrait: false },
+      { src: ceiling3, alt: "Gypsum ceiling with recessed spotlights", portrait: false },
+      { src: tvunit4, alt: "Living room with gypsum ceiling & TV unit", portrait: false },
+    ],
+    seoTitle: "Gypsum False Ceiling Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Durable gypsum false ceiling in Thanjavur with warm cove lighting and clean finishing by Kolorstones Home Interiors.",
+  },
+  {
+    slug: "pooja-room-design-thanjavur",
+    keyword: "pooja room design Thanjavur",
+    badge: "Sacred Spaces",
+    title: "Pooja Room Design in Thanjavur",
+    description:
+      "Honor tradition with a serene pooja room design in Thanjavur — crafted with CNC jaali doors, warm backlit Om panels, brass bell accents, and concealed drawers for pooja essentials.",
+    highlights: [
+      "Custom mandir units for dedicated rooms or living-room niches",
+      "CNC-cut jaali shutters, teak/walnut veneers & warm backlighting",
+      "Drawers and cabinets for lamps, incense & pooja items",
+    ],
+    images: [
+      { src: pooja1, alt: "Pooja room design in Thanjavur", portrait: false },
+      { src: pooja2, alt: "Wooden mandir unit with CNC jaali", portrait: false },
+      { src: pooja3, alt: "Modern pooja cabinet with warm lighting", portrait: false },
+    ],
+    seoTitle: "Pooja Room Design Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Traditional and modern pooja room design in Thanjavur with CNC jaali doors, warm lighting & custom storage by Kolorstones.",
+  },
+  {
+    slug: "living-room-interior-thanjavur",
+    keyword: "living room interior Thanjavur",
+    badge: "Living Spaces",
+    title: "Living Room Interior in Thanjavur",
+    description:
+      "Welcome guests into a thoughtfully planned living room interior in Thanjavur — uniting custom TV walls, decorative partitions, false ceilings, and comfortable seating layouts.",
+    highlights: [
+      "Coordinated TV unit, crockery display & foyer partition",
+      "Layered ambient, task & accent lighting",
+      "Balanced color palettes suited for natural daylight",
+    ],
+    images: [
+      { src: living1, alt: "Living room interior in Thanjavur", portrait: false },
+      { src: living2, alt: "Living room with crockery & partition unit", portrait: false },
+      { src: living3, alt: "Spacious modern living room interior", portrait: false },
+    ],
+    seoTitle: "Living Room Interior Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Design a welcoming living room interior in Thanjavur with custom TV units, partitions, and false ceilings by Kolorstones.",
+  },
+  {
+    slug: "dining-room-interior-design-thanjavur",
+    keyword: "dining room interior design Thanjavur",
+    badge: "Dining & Crockery",
+    title: "Dining Room Interior Design in Thanjavur",
+    description:
+      "Bring family meals together with our dining room interior design in Thanjavur — featuring custom crockery units, breakfast counters, pendant lighting, and seamless kitchen connectivity.",
+    highlights: [
+      "Glass-front crockery units with warm internal LED strips",
+      "Stylish partitions separating dining and living zones",
+      "Coordinated chandelier & false ceiling accents",
+    ],
+    images: [
+      { src: dining1, alt: "Dining room interior design in Thanjavur", portrait: false },
+      { src: dining2, alt: "Modern dining area with crockery unit", portrait: false },
+      { src: dining3, alt: "Family dining space with pendant light", portrait: false },
+    ],
+    seoTitle: "Dining Room Interior Design Thanjavur | Kolorstones",
+    seoDescription:
+      "Custom dining room interior design in Thanjavur with crockery units, partitions, and ambient lighting by Kolorstones.",
   },
 ];
 
