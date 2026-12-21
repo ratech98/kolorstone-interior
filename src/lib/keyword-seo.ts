@@ -68,6 +68,13 @@ import pooja3 from "@/assets/seo-gallery/pooja3.png";
 import living1 from "@/assets/seo-gallery/living1.png";
 import living2 from "@/assets/seo-gallery/living2.jpeg";
 import living3 from "@/assets/seo-gallery/living3.jpeg";
+import living4 from "@/assets/seo-gallery/living4.jpeg";
+import crockery1 from "@/assets/seo-gallery/crockery1.jpeg";
+import study4 from "@/assets/seo-gallery/study4.jpeg";
+import wardrobe5 from "@/assets/seo-gallery/wardrobe5.png";
+import wardrobe6 from "@/assets/seo-gallery/wardrobe6.png";
+import tvunit5 from "@/assets/seo-gallery/tvunit5.png";
+import tvunit6 from "@/assets/seo-gallery/tvunit6.png";
 
 export interface KeywordSeoImage {
   src: string | StaticImageData;
@@ -927,6 +934,216 @@ export const KEYWORD_SEO_PAGES: KeywordSeoEntry[] = [
     seoTitle: "Dining Room Interior Design Thanjavur | Kolorstones",
     seoDescription:
       "Custom dining room interior design in Thanjavur with crockery units, partitions, and ambient lighting by Kolorstones.",
+  },
+  {
+    slug: "kids-room-interior-thanjavur",
+    keyword: "kids room interior Thanjavur",
+    badge: "Kids & Study",
+    title: "Kids Room Interior in Thanjavur",
+    description:
+      "Design a cheerful, adaptable kids room interior in Thanjavur with built-in study desks, bookcases, playful wardrobes, and safe rounded-edge furniture that grows with your child.",
+    highlights: [
+      "Integrated study table, bookshelf & toy storage",
+      "Child-safe rounded edges and non-toxic finishes",
+      "Bright, easy-to-clean laminates built for everyday use",
+    ],
+    images: [
+      { src: bedroom4, alt: "Kids room interior in Thanjavur", portrait: false },
+      { src: bedroom12, alt: "Kids bedroom with study desk", portrait: false },
+      { src: study4, alt: "Custom study & wardrobe unit", portrait: false },
+    ],
+    seoTitle: "Kids Room Interior Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom kids room interior in Thanjavur with study desks, wardrobes, and safe finishes by Kolorstones Home Interiors.",
+  },
+  {
+    slug: "crockery-unit-design-thanjavur",
+    keyword: "crockery unit design Thanjavur",
+    badge: "Dining Storage",
+    title: "Crockery Unit Design in Thanjavur",
+    description:
+      "Showcase your tableware with a custom crockery unit design in Thanjavur — featuring tinted glass shutters, warm internal LED strip lighting, and deep base drawers for servingware.",
+    highlights: [
+      "Fluted or clear glass shutters with aluminium profiles",
+      "Warm concealed LED lighting for an elegant display",
+      "Deep lower drawers for dinner sets & appliances",
+    ],
+    images: [
+      { src: crockery1, alt: "Crockery unit design in Thanjavur", portrait: false },
+      { src: dining2, alt: "Dining room with custom crockery cabinet", portrait: false },
+      { src: living2, alt: "Living-dining crockery display unit", portrait: false },
+    ],
+    seoTitle: "Crockery Unit Design Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom crockery unit design in Thanjavur with glass shutters, LED lighting, and deep storage by Kolorstones.",
+  },
+  {
+    slug: "study-room-interior-design-thanjavur",
+    keyword: "study room interior design Thanjavur",
+    badge: "Study & Work",
+    title: "Study Room Interior Design in Thanjavur",
+    description:
+      "Boost focus and organization with our study room interior design in Thanjavur — combining ergonomic L-shaped desks, overhead bookshelves, concealed cable trays, and glare-free task lighting.",
+    highlights: [
+      "Custom-width study desks with drawer & cabinet storage",
+      "Overhead bookshelves & glass-front display cabinets",
+      "Concealed power sockets and task lighting",
+    ],
+    images: [
+      { src: study4, alt: "Study room interior design in Thanjavur", portrait: false },
+      { src: bedroom12, alt: "Bedroom study corner with wardrobe", portrait: false },
+      { src: wardrobe5, alt: "Compact study and storage unit", portrait: false },
+    ],
+    seoTitle: "Study Room Interior Design Thanjavur | Kolorstones",
+    seoDescription:
+      "Ergonomic study room interior design in Thanjavur with custom desks, bookshelves, and lighting by Kolorstones.",
+  },
+  {
+    slug: "home-office-interior-thanjavur",
+    keyword: "home office interior Thanjavur",
+    badge: "Work From Home",
+    title: "Home Office Interior in Thanjavur",
+    description:
+      "Work comfortably from home with a dedicated home office interior in Thanjavur — designed for video-call-ready backdrops, quiet acoustics, and clutter-free document storage.",
+    highlights: [
+      "Ergonomic desk depth for dual monitors & accessories",
+      "Clean, professional backdrop with warm accent lighting",
+      "Lockable file drawers and overhead storage",
+    ],
+    images: [
+      { src: study4, alt: "Home office interior in Thanjavur", portrait: false },
+      { src: tvunit5, alt: "Modern home workspace wall", portrait: false },
+      { src: bedroom11, alt: "Compact home office setup", portrait: false },
+    ],
+    seoTitle: "Home Office Interior Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom home office interior in Thanjavur with ergonomic desks, storage cabinets, and clean lighting by Kolorstones.",
+  },
+  {
+    slug: "wall-paneling-thanjavur",
+    keyword: "wall paneling Thanjavur",
+    badge: "Wall Finishes",
+    title: "Wall Paneling in Thanjavur",
+    description:
+      "Add warmth and texture to your interiors with custom wall paneling in Thanjavur — from fluted wooden slats and marble-finish PVC/WPC panels to upholstered bedroom accent walls.",
+    highlights: [
+      "Fluted WPC, charcoal louvers & veneer wall paneling",
+      "Backlit marble-finish TV & headboard accent walls",
+      "Moisture-resistant, low-maintenance finishes",
+    ],
+    images: [
+      { src: tvunit2, alt: "Fluted wall paneling in Thanjavur", portrait: false },
+      { src: tvunit6, alt: "Wood and marble wall paneling", portrait: false },
+      { src: bedroom8, alt: "Bedroom chevron wall paneling", portrait: true },
+    ],
+    seoTitle: "Wall Paneling in Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Designer wall paneling in Thanjavur including fluted louvers, WPC panels, and backlit accent walls by Kolorstones.",
+  },
+  {
+    slug: "wooden-furniture-thanjavur",
+    keyword: "wooden furniture Thanjavur",
+    badge: "Custom Woodwork",
+    title: "Wooden Furniture in Thanjavur",
+    description:
+      "Get custom-built wooden furniture in Thanjavur crafted to fit your exact room proportions — from solid wood beds and dining tables to modular consoles and pooja mandirs.",
+    highlights: [
+      "Custom dimensions tailored to your home layout",
+      "Seasoned wood, BWR ply & natural veneer finishes",
+      "Built for long-term durability in Tamil Nadu climate",
+    ],
+    images: [
+      { src: dining1, alt: "Custom wooden dining furniture in Thanjavur", portrait: false },
+      { src: pooja1, alt: "Wooden pooja mandir furniture", portrait: false },
+      { src: tvunit4, alt: "Wooden TV console furniture", portrait: false },
+    ],
+    seoTitle: "Wooden Furniture in Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom wooden furniture in Thanjavur crafted for bedrooms, dining rooms, living rooms, and pooja spaces by Kolorstones.",
+  },
+  {
+    slug: "custom-furniture-makers-thanjavur",
+    keyword: "custom furniture makers Thanjavur",
+    badge: "Bespoke Craft",
+    title: "Custom Furniture Makers in Thanjavur",
+    description:
+      "As experienced custom furniture makers in Thanjavur, we build one-of-a-kind beds, wardrobes, study desks, crockery units, and consoles that match your interior theme.",
+    highlights: [
+      "Made-to-order furniture with 3D approval before production",
+      "Choice of laminates, veneers, PU & fluted glass",
+      "Precision joinery and branded soft-close hardware",
+    ],
+    images: [
+      { src: wardrobe6, alt: "Custom-made wardrobe in Thanjavur", portrait: false },
+      { src: dressing1, alt: "Custom vanity and mirror unit", portrait: true },
+      { src: tvunit3, alt: "Bespoke living room console", portrait: false },
+    ],
+    seoTitle: "Custom Furniture Makers Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Trusted custom furniture makers in Thanjavur for made-to-order wardrobes, beds, TV units, and study desks.",
+  },
+  {
+    slug: "carpenters-in-thanjavur",
+    keyword: "carpenters in Thanjavur",
+    badge: "Skilled Execution",
+    title: "Skilled Carpenters in Thanjavur",
+    description:
+      "Looking for reliable carpenters in Thanjavur? Our in-house carpentry and modular installation team delivers clean, plumb, and on-time woodwork backed by 3D drawings and site supervision.",
+    highlights: [
+      "Trained carpentry teams supervised by site engineers",
+      "Precision cutting, edge-banding & hardware alignment",
+      "Clean site handover with zero leftover mess",
+    ],
+    images: [
+      { src: kitchen1, alt: "Precision carpentry for modular kitchen", portrait: false },
+      { src: wardrobe1, alt: "Custom carpentry wardrobe in Thanjavur", portrait: false },
+      { src: pooja2, alt: "Detailed woodwork for pooja unit", portrait: false },
+    ],
+    seoTitle: "Carpenters in Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Hire skilled carpenters in Thanjavur for modular kitchens, wardrobes, TV units, and custom woodwork with Kolorstones.",
+  },
+  {
+    slug: "shoe-rack-design-thanjavur",
+    keyword: "shoe rack design Thanjavur",
+    badge: "Entryway Storage",
+    title: "Shoe Rack Design in Thanjavur",
+    description:
+      "Keep your entrance neat and welcoming with a custom shoe rack design in Thanjavur — featuring ventilated shutters, cushioned seating benches, and concealed key/umbrella drawers.",
+    highlights: [
+      "Ventilated louver or slim tilt-out shoe compartments",
+      "Optional cushioned bench for comfortable seating",
+      "Compact depth that fits narrow foyers and corridors",
+    ],
+    images: [
+      { src: living1, alt: "Entryway shoe rack and partition design", portrait: false },
+      { src: living4, alt: "Foyer storage and living entrance", portrait: false },
+      { src: wardrobe5, alt: "Compact entryway cabinet", portrait: false },
+    ],
+    seoTitle: "Shoe Rack Design Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom shoe rack design in Thanjavur with seating bench and ventilated storage for foyers and entrances by Kolorstones.",
+  },
+  {
+    slug: "foyer-and-entrance-interior-thanjavur",
+    keyword: "foyer and entrance interior Thanjavur",
+    badge: "First Impressions",
+    title: "Foyer and Entrance Interior in Thanjavur",
+    description:
+      "Set the tone for your entire home with a welcoming foyer and entrance interior in Thanjavur — combining decorative partitions, console tables, mirrors, and warm spotlighting.",
+    highlights: [
+      "Decorative jaali or fluted-glass privacy partitions",
+      "Integrated shoe cabinet, console & statement mirror",
+      "Warm welcome lighting for an inviting entrance",
+    ],
+    images: [
+      { src: living2, alt: "Foyer and entrance interior in Thanjavur", portrait: false },
+      { src: living4, alt: "Entrance partition and living view", portrait: false },
+      { src: dressing2, alt: "Backlit entrance mirror and console", portrait: true },
+    ],
+    seoTitle: "Foyer and Entrance Interior Thanjavur | Kolorstones",
+    seoDescription:
+      "Design a welcoming foyer and entrance interior in Thanjavur with partitions, shoe racks, and lighting by Kolorstones.",
   },
 ];
 
