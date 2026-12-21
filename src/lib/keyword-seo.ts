@@ -1355,6 +1355,216 @@ export const KEYWORD_SEO_PAGES: KeywordSeoEntry[] = [
     seoDescription:
       "Professional office interior designers in Thanjavur for workstations, cabins, reception areas, and commercial spaces.",
   },
+  {
+    slug: "shop-interior-designers-thanjavur",
+    keyword: "shop interior designers Thanjavur",
+    badge: "Retail Spaces",
+    title: "Shop Interior Designers in Thanjavur",
+    description:
+      "Attract more walk-in customers with our shop interior designers in Thanjavur — crafting smart display shelving, billing counters, signage walls, and bright, inviting lighting.",
+    highlights: [
+      "Custom product display racks & glass showcase units",
+      "Functional cash counter & back-office storage",
+      "Fast commercial turnaround to minimize shop downtime",
+    ],
+    images: [
+      { src: crockery1, alt: "Retail glass display unit in Thanjavur", portrait: false },
+      { src: living1, alt: "Bright commercial interior layout", portrait: false },
+      { src: ceiling2, alt: "Commercial false ceiling lighting", portrait: false },
+    ],
+    seoTitle: "Shop Interior Designers Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom shop interior designers in Thanjavur for retail displays, billing counters, and lighting by Kolorstones.",
+  },
+  {
+    slug: "showroom-interior-design-thanjavur",
+    keyword: "showroom interior design Thanjavur",
+    badge: "Showrooms",
+    title: "Showroom Interior Design in Thanjavur",
+    description:
+      "Showcase your brand at its best with our showroom interior design in Thanjavur — uniting high-impact feature walls, spotlighting, customer lounge seating, and modular display bays.",
+    highlights: [
+      "Brand-aligned color palette, signage & reception desk",
+      "Focused track & cove lighting to highlight merchandise",
+      "Durable commercial-grade flooring and wall paneling",
+    ],
+    images: [
+      { src: tvunit4, alt: "Showroom feature wall and display", portrait: false },
+      { src: living3, alt: "Customer lounge and showroom space", portrait: false },
+      { src: ceiling1, alt: "Showroom designer ceiling lighting", portrait: true },
+    ],
+    seoTitle: "Showroom Interior Design Thanjavur | Kolorstones",
+    seoDescription:
+      "Impactful showroom interior design in Thanjavur with custom display bays, lighting, and reception areas by Kolorstones.",
+  },
+  {
+    slug: "clinic-interior-design-thanjavur",
+    keyword: "clinic interior design Thanjavur",
+    badge: "Healthcare",
+    title: "Clinic Interior Design in Thanjavur",
+    description:
+      "Create a calm, hygienic environment for patients with our clinic interior design in Thanjavur — featuring clean reception desks, comfortable waiting areas, and easy-to-sanitize consultation rooms.",
+    highlights: [
+      "Hygienic, wipe-clean laminate & non-porous surfaces",
+      "Efficient patient flow from reception to consultation",
+      "Soothing lighting and acoustic privacy for cabins",
+    ],
+    images: [
+      { src: study4, alt: "Clinic consultation desk and storage", portrait: false },
+      { src: living2, alt: "Clean reception and waiting area", portrait: false },
+      { src: wardrobe5, alt: "Medical storage cabinetry", portrait: false },
+    ],
+    seoTitle: "Clinic Interior Design Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Hygienic, calming clinic interior design in Thanjavur for dental, medical, and diagnostic centers by Kolorstones.",
+  },
+  {
+    slug: "restaurant-and-cafe-interior-thanjavur",
+    keyword: "restaurant and cafe interior Thanjavur",
+    badge: "Hospitality",
+    title: "Restaurant & Cafe Interior in Thanjavur",
+    description:
+      "Turn first-time visitors into regulars with our restaurant and cafe interior in Thanjavur — blending warm pendant lighting, Instagram-worthy accent walls, and durable, easy-to-clean dining zones.",
+    highlights: [
+      "Cozy booth seating, pendant lights & warm wood accents",
+      "Efficient service counter & kitchen pass-through layout",
+      "Durable commercial finishes built for high footfall",
+    ],
+    images: [
+      { src: dining3, alt: "Cafe and restaurant dining interior", portrait: false },
+      { src: kitchen2, alt: "Open kitchen and service counter", portrait: false },
+      { src: dining1, alt: "Modern dining seating layout", portrait: false },
+    ],
+    seoTitle: "Restaurant and Cafe Interior Thanjavur | Kolorstones",
+    seoDescription:
+      "Creative restaurant and cafe interior in Thanjavur with custom seating, lighting, and service counters by Kolorstones.",
+  },
+  {
+    slug: "interior-design-packages-thanjavur",
+    keyword: "interior design packages Thanjavur",
+    badge: "All-In-One",
+    title: "Interior Design Packages in Thanjavur",
+    description:
+      "Choose from flexible interior design packages in Thanjavur tailored for 1BHK, 2BHK, 3BHK, and villa homes — with clear inclusions, branded materials, and predictable timelines.",
+    highlights: [
+      "Essential, Premium & Luxury packages to fit your budget",
+      "Includes 3D design, modular kitchen, wardrobes & TV unit",
+      "10-year warranty and zero hidden charges",
+    ],
+    images: [
+      { src: interior1, alt: "Complete home interior package", portrait: false },
+      { src: kitchen1, alt: "Package modular kitchen", portrait: false },
+      { src: bedroom1, alt: "Package bedroom wardrobe", portrait: false },
+    ],
+    seoTitle: "Interior Design Packages Thanjavur | Kolorstones",
+    seoDescription:
+      "Explore transparent interior design packages in Thanjavur for 1BHK, 2BHK, 3BHK, and villas at Kolorstones Home Interiors.",
+  },
+  {
+    slug: "interior-design-cost-in-thanjavur",
+    keyword: "interior design cost in Thanjavur",
+    badge: "Cost Guide",
+    title: "Interior Design Cost in Thanjavur",
+    description:
+      "Plan your home budget confidently with a transparent breakdown of interior design cost in Thanjavur — covering modular kitchens, wardrobes, false ceilings, and full-home turnkey execution.",
+    highlights: [
+      "Itemized room-by-room estimate before work begins",
+      "Clear comparison of BWR ply, HDHMR & finish options",
+      "Free site visit and custom 3D quotation",
+    ],
+    images: [
+      { src: kitchen8, alt: "Modular kitchen cost example", portrait: false },
+      { src: wardrobe2, alt: "Wardrobe cost example", portrait: false },
+      { src: living1, alt: "Living room interior cost example", portrait: false },
+    ],
+    seoTitle: "Interior Design Cost in Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Know the exact interior design cost in Thanjavur. Get a free itemized quotation and 3D design from Kolorstones.",
+  },
+  {
+    slug: "interior-design-cost-per-sq-ft-tamil-nadu",
+    keyword: "interior design cost per sq ft Tamil Nadu",
+    badge: "Pricing Guide",
+    title: "Interior Design Cost Per Sq Ft in Tamil Nadu",
+    description:
+      "Understand interior design cost per sq ft in Tamil Nadu across different plywood grades, laminates, acrylics, and turnkey scopes — so you can compare quotes apples-to-apples.",
+    highlights: [
+      "Transparent per-sq-ft rates for kitchens, wardrobes & lofts",
+      "No hidden hardware, installation, or transport markups",
+      "Serving Thanjavur, Trichy, Kumbakonam & across Tamil Nadu",
+    ],
+    images: [
+      { src: kitchen13, alt: "Per sq ft modular kitchen finish", portrait: false },
+      { src: wardrobe4, alt: "Per sq ft modular wardrobe", portrait: false },
+      { src: tvunit1, alt: "Living room TV unit pricing", portrait: false },
+    ],
+    seoTitle: "Interior Design Cost Per Sq Ft Tamil Nadu | Kolorstones",
+    seoDescription:
+      "Check transparent interior design cost per sq ft in Tamil Nadu for modular kitchens, wardrobes, and full homes.",
+  },
+  {
+    slug: "low-budget-interior-design-thanjavur",
+    keyword: "low budget interior design Thanjavur",
+    badge: "Budget Friendly",
+    title: "Low Budget Interior Design in Thanjavur",
+    description:
+      "Achieve a clean, modern home without overspending. Our low budget interior design in Thanjavur focuses on high-impact essentials, durable BWR ply, and smart laminate combinations.",
+    highlights: [
+      "Value-engineered layouts that prioritize daily utility",
+      "Durable BWR plywood & soft-close hardware even on a budget",
+      "Fixed-budget quotes with zero surprise add-ons",
+    ],
+    images: [
+      { src: kitchen28, alt: "Low budget modular kitchen in Thanjavur", portrait: false },
+      { src: bedroom2, alt: "Budget-friendly bedroom wardrobe", portrait: false },
+      { src: tvunit3, alt: "Simple modern TV unit", portrait: false },
+    ],
+    seoTitle: "Low Budget Interior Design Thanjavur | Kolorstones",
+    seoDescription:
+      "Get stylish, durable low budget interior design in Thanjavur with transparent pricing from Kolorstones Home Interiors.",
+  },
+  {
+    slug: "budget-home-interior-thanjavur",
+    keyword: "budget home interior Thanjavur",
+    badge: "Smart Value",
+    title: "Budget Home Interior in Thanjavur",
+    description:
+      "Our budget home interior in Thanjavur brings thoughtful space planning and factory-finished woodwork within reach — ideal for first-time homeowners and rental-ready apartments.",
+    highlights: [
+      "Essential kitchen, wardrobe & TV unit packages",
+      "Clean, low-maintenance matte & woodgrain laminates",
+      "On-time handover with 10-year woodwork warranty",
+    ],
+    images: [
+      { src: bedroom1, alt: "Budget home bedroom interior", portrait: false },
+      { src: kitchen29, alt: "Budget home modular kitchen", portrait: false },
+      { src: living4, alt: "Budget living room interior", portrait: false },
+    ],
+    seoTitle: "Budget Home Interior Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Affordable budget home interior in Thanjavur with quality BWR ply and custom 3D design by Kolorstones.",
+  },
+  {
+    slug: "2bhk-interior-cost-thanjavur",
+    keyword: "2BHK interior cost Thanjavur",
+    badge: "2BHK Estimate",
+    title: "2BHK Interior Cost in Thanjavur",
+    description:
+      "Get a realistic, itemized 2BHK interior cost in Thanjavur covering your modular kitchen, two bedroom wardrobes, TV unit, pooja unit, and false ceiling — tailored to your exact floor plan.",
+    highlights: [
+      "Clear breakdown for Essential, Standard & Premium 2BHK scopes",
+      "Customizable inclusions — pay only for what you need",
+      "Free floor-plan review and 3D cost estimate",
+    ],
+    images: [
+      { src: living1, alt: "2BHK living room interior", portrait: false },
+      { src: kitchen1, alt: "2BHK modular kitchen", portrait: false },
+      { src: bedroom5, alt: "2BHK master bedroom", portrait: false },
+    ],
+    seoTitle: "2BHK Interior Cost in Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Check itemized 2BHK interior cost in Thanjavur. Get a free 3D design and custom quote from Kolorstones Home Interiors.",
+  },
 ];
 
 export function getKeywordSeo(slug: string): KeywordSeoEntry | undefined {
