@@ -1775,6 +1775,216 @@ export const KEYWORD_SEO_PAGES: KeywordSeoEntry[] = [
     seoDescription:
       "Custom modular kitchen in Kumbakonam with BWR waterproof ply, 3D design, and turnkey installation by Kolorstones.",
   },
+  {
+    slug: "interior-designers-in-pattukkottai",
+    keyword: "interior designers in Pattukkottai",
+    badge: "Pattukkottai",
+    title: "Interior Designers in Pattukkottai",
+    description:
+      "Bringing studio-grade home interiors to Pattukkottai. Kolorstones Home Interiors designs and executes modular kitchens, wardrobes, TV units, and pooja rooms with dedicated site supervision.",
+    highlights: [
+      "Free site visit & measurement across Pattukkottai",
+      "Custom 3D designs for independent homes & apartments",
+      "BWR waterproof ply & 10-year modular woodwork warranty",
+    ],
+    images: [
+      { src: interior1, alt: "Home interior design in Pattukkottai", portrait: false },
+      { src: kitchen1, alt: "Modular kitchen in Pattukkottai", portrait: false },
+      { src: bedroom5, alt: "Bedroom interior in Pattukkottai", portrait: false },
+    ],
+    seoTitle: "Interior Designers in Pattukkottai | Kolorstones Home Interiors",
+    seoDescription:
+      "Trusted interior designers in Pattukkottai for modular kitchens, wardrobes, and full home interiors by Kolorstones.",
+  },
+  {
+    slug: "modular-kitchen-in-pattukkottai",
+    keyword: "modular kitchen in Pattukkottai",
+    badge: "Pattukkottai Kitchens",
+    title: "Modular Kitchen in Pattukkottai",
+    description:
+      "Upgrade your Pattukkottai kitchen with factory-finished modular cabinets, BWR waterproof plywood, and soft-close hardware built for daily South Indian cooking.",
+    highlights: [
+      "L-shaped, U-shaped & parallel modular kitchen layouts",
+      "Moisture-resistant BWR ply & branded tandem drawers",
+      "Clean installation with chimney & hob integration",
+    ],
+    images: [
+      { src: kitchen3, alt: "Modular kitchen in Pattukkottai", portrait: false },
+      { src: kitchen5, alt: "Custom kitchen cabinets in Pattukkottai", portrait: false },
+      { src: kitchen10, alt: "Modern modular kitchen design", portrait: false },
+    ],
+    seoTitle: "Modular Kitchen in Pattukkottai | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom modular kitchen in Pattukkottai with BWR waterproof ply, 3D design, and turnkey execution by Kolorstones.",
+  },
+  {
+    slug: "interior-designers-in-papanasam",
+    keyword: "interior designers in Papanasam",
+    badge: "Papanasam",
+    title: "Interior Designers in Papanasam",
+    description:
+      "Located just minutes away in Thanjavur, Kolorstones serves Papanasam homeowners with end-to-end residential interiors, modular kitchens, wardrobes, and traditional pooja rooms.",
+    highlights: [
+      "Quick on-site visits & measurements in Papanasam",
+      "Transparent itemized quotes with zero hidden costs",
+      "End-to-end carpentry, false ceiling & lighting execution",
+    ],
+    images: [
+      { src: living1, alt: "Living room interior in Papanasam", portrait: false },
+      { src: pooja1, alt: "Pooja room design in Papanasam", portrait: false },
+      { src: bedroom3, alt: "Bedroom interior in Papanasam", portrait: false },
+    ],
+    seoTitle: "Interior Designers in Papanasam | Kolorstones Home Interiors",
+    seoDescription:
+      "Reliable interior designers in Papanasam for modular kitchens, wardrobes, pooja rooms, and turnkey homes by Kolorstones.",
+  },
+  {
+    slug: "interior-designers-in-orathanadu",
+    keyword: "interior designers in Orathanadu",
+    badge: "Orathanadu",
+    title: "Interior Designers in Orathanadu",
+    description:
+      "Kolorstones Home Interiors brings modern, durable home interiors to Orathanadu — crafting custom modular kitchens, wardrobes, TV units, and false ceilings tailored to your family's needs.",
+    highlights: [
+      "Free site visit & 3D design consultation in Orathanadu",
+      "Durable BWR ply & termite-resistant finishes",
+      "On-time turnkey handover with site supervision",
+    ],
+    images: [
+      { src: living2, alt: "Home interior design in Orathanadu", portrait: false },
+      { src: kitchen8, alt: "Modular kitchen in Orathanadu", portrait: false },
+      { src: wardrobe2, alt: "Custom wardrobe in Orathanadu", portrait: false },
+    ],
+    seoTitle: "Interior Designers in Orathanadu | Kolorstones Home Interiors",
+    seoDescription:
+      "Expert interior designers in Orathanadu for modular kitchens, wardrobes, and full home interiors by Kolorstones.",
+  },
+  {
+    slug: "interior-designers-in-mayiladuthurai",
+    keyword: "interior designers in Mayiladuthurai",
+    badge: "Mayiladuthurai",
+    title: "Interior Designers in Mayiladuthurai",
+    description:
+      "Serving Mayiladuthurai with complete residential and commercial interior solutions — from 3D concept visualization to factory-finished modular kitchens, wardrobes, and false ceilings.",
+    highlights: [
+      "Dedicated project execution across Mayiladuthurai",
+      "Custom 1BHK, 2BHK, 3BHK & villa interior packages",
+      "10-year warranty on modular woodwork and hardware",
+    ],
+    images: [
+      { src: bedroom8, alt: "Bedroom interior in Mayiladuthurai", portrait: true },
+      { src: kitchen11, alt: "Modular kitchen in Mayiladuthurai", portrait: false },
+      { src: dining1, alt: "Dining room interior in Mayiladuthurai", portrait: false },
+    ],
+    seoTitle: "Interior Designers in Mayiladuthurai | Kolorstones",
+    seoDescription:
+      "Trusted interior designers in Mayiladuthurai for modular kitchens, wardrobes, and turnkey home interiors by Kolorstones.",
+  },
+  {
+    slug: "interior-designers-in-tiruvarur",
+    keyword: "interior designers in Tiruvarur",
+    badge: "Tiruvarur",
+    title: "Interior Designers in Tiruvarur",
+    description:
+      "Transform your Tiruvarur home with Kolorstones Home Interiors — offering custom 3D designs, BWR-ply modular kitchens, sliding wardrobes, pooja mandirs, and turnkey execution.",
+    highlights: [
+      "End-to-end design & execution across Tiruvarur district",
+      "Transparent per-sq-ft pricing & milestone payments",
+      "Skilled carpentry & clean, on-time handover",
+    ],
+    images: [
+      { src: tvunit2, alt: "Living room TV unit in Tiruvarur", portrait: false },
+      { src: kitchen16, alt: "Modular kitchen in Tiruvarur", portrait: false },
+      { src: bedroom9, alt: "Master bedroom interior in Tiruvarur", portrait: false },
+    ],
+    seoTitle: "Interior Designers in Tiruvarur | Kolorstones Home Interiors",
+    seoDescription:
+      "Experienced interior designers in Tiruvarur for modular kitchens, bedrooms, and full home interiors by Kolorstones.",
+  },
+  {
+    slug: "interior-designers-in-trichy",
+    keyword: "interior designers in Trichy",
+    badge: "Trichy",
+    title: "Interior Designers in Trichy",
+    description:
+      "Kolorstones Home Interiors serves Trichy (Tiruchirappalli) with contemporary residential and commercial interiors — combining 3D visualization, factory-finished woodwork, and turnkey delivery.",
+    highlights: [
+      "Serving apartments, villas & offices across Trichy",
+      "Modular kitchens, wardrobes, false ceilings & TV units",
+      "10-year warranty with dedicated site supervision",
+    ],
+    images: [
+      { src: ceiling1, alt: "False ceiling and living interior in Trichy", portrait: true },
+      { src: kitchen2, alt: "Island modular kitchen in Trichy", portrait: false },
+      { src: living3, alt: "Modern living room in Trichy", portrait: false },
+    ],
+    seoTitle: "Interior Designers in Trichy | Kolorstones Home Interiors",
+    seoDescription:
+      "Top interior designers in Trichy for apartments, villas, modular kitchens, and turnkey execution by Kolorstones.",
+  },
+  {
+    slug: "interior-designers-medical-college-road-thanjavur",
+    keyword: "interior designers Medical College Road Thanjavur",
+    badge: "Medical College Rd",
+    title: "Interior Designers near Medical College Road, Thanjavur",
+    description:
+      "Located right in Nanjikottai near Medical College Road, Thanjavur, Kolorstones offers fast on-site visits, studio material selection, and turnkey interiors for homes and clinics.",
+    highlights: [
+      "Minutes away from Medical College Road, Thanjavur",
+      "Residential homes, apartments & medical clinic interiors",
+      "Free site measurement and 3D quotation",
+    ],
+    images: [
+      { src: study4, alt: "Clinic and home office interior near Medical College Road", portrait: false },
+      { src: kitchen1, alt: "Modular kitchen near Medical College Road", portrait: false },
+      { src: bedroom6, alt: "Bedroom interior near Medical College Road", portrait: false },
+    ],
+    seoTitle: "Interior Designers Medical College Road Thanjavur | Kolorstones",
+    seoDescription:
+      "Visit Kolorstones near Medical College Road, Thanjavur for residential, clinic, and modular kitchen interiors.",
+  },
+  {
+    slug: "interior-designers-vallam-thanjavur",
+    keyword: "interior designers Vallam Thanjavur",
+    badge: "Vallam",
+    title: "Interior Designers in Vallam, Thanjavur",
+    description:
+      "Serving Vallam and surrounding Thanjavur neighborhoods with complete home interior design — from modular kitchens and wardrobes to false ceilings and custom pooja rooms.",
+    highlights: [
+      "Fast site visits & supervision in Vallam, Thanjavur",
+      "BWR waterproof ply & branded soft-close hardware",
+      "Transparent pricing for 1BHK, 2BHK, 3BHK & villas",
+    ],
+    images: [
+      { src: interior1, alt: "Home interior in Vallam, Thanjavur", portrait: false },
+      { src: kitchen13, alt: "Modular kitchen in Vallam", portrait: false },
+      { src: wardrobe4, alt: "Custom wardrobe in Vallam", portrait: false },
+    ],
+    seoTitle: "Interior Designers Vallam Thanjavur | Kolorstones Home Interiors",
+    seoDescription:
+      "Trusted interior designers in Vallam, Thanjavur for modular kitchens, wardrobes, and turnkey home interiors.",
+  },
+  {
+    slug: "modular-kitchen-in-mayiladuthurai",
+    keyword: "modular kitchen in Mayiladuthurai",
+    badge: "Mayiladuthurai Kitchens",
+    title: "Modular Kitchen in Mayiladuthurai",
+    description:
+      "Get a durable, easy-to-clean modular kitchen in Mayiladuthurai crafted with BWR waterproof plywood, soft-close tandem drawers, and custom 3D layouts designed for Indian cooking.",
+    highlights: [
+      "L-shaped, U-shaped, parallel & island kitchen layouts",
+      "Moisture-resistant BWR ply & acrylic/laminate shutters",
+      "Free 3D kitchen design & turnkey installation",
+    ],
+    images: [
+      { src: kitchen5, alt: "Modular kitchen in Mayiladuthurai", portrait: false },
+      { src: kitchen10, alt: "Modern modular kitchen cabinets", portrait: false },
+      { src: kitchen24, alt: "Handleless modular kitchen in Mayiladuthurai", portrait: false },
+    ],
+    seoTitle: "Modular Kitchen in Mayiladuthurai | Kolorstones Home Interiors",
+    seoDescription:
+      "Custom modular kitchen in Mayiladuthurai with BWR waterproof ply, 3D design, and turnkey execution by Kolorstones.",
+  },
 ];
 
 export function getKeywordSeo(slug: string): KeywordSeoEntry | undefined {
