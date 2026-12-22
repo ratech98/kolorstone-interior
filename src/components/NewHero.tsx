@@ -1,6 +1,7 @@
 "use client";
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
+import Link from "next/link";
 // import Link from "next/link";
 import heroImg from "@/assets/hero_img1.png";
 import heroMobileImg from "@/assets/hero_mobile_img.png";
@@ -217,10 +218,25 @@ export default function NewHero() {
                 }
                 className="w-full sm:w-auto"
               >
-                <span className="bg-[#3F6A80] text-white px-8 py-3.5 rounded-full text-sm font-medium tracking-wide hover:bg-[#2e4d5d] transition w-full shadow-lg lg:shadow-none">
+                <span className="inline-flex justify-center bg-[#3F6A80] text-white px-8 py-3.5 rounded-full text-sm font-medium tracking-wide hover:bg-[#2e4d5d] transition w-full shadow-lg lg:shadow-none">
                   ENQUIRY NOW
                 </span>
               </a>
+              <Link
+                href="/gallery"
+                onClick={() =>
+                  trackEvent({
+                    action: "click",
+                    category: "Hero CTA",
+                    label: "Gallery",
+                  })
+                }
+                className="w-full sm:w-auto"
+              >
+                <span className="inline-flex justify-center border border-white lg:border-[#3F6A80] text-white lg:text-[#3F6A80] bg-white/10 lg:bg-transparent backdrop-blur-sm lg:backdrop-blur-none px-8 py-3.5 rounded-full text-sm font-medium tracking-wide hover:bg-white hover:text-[#3F6A80] transition w-full shadow-lg lg:shadow-none">
+                  GALLERY
+                </span>
+              </Link>
             </div>
           </AnimatedText>
         </div>
