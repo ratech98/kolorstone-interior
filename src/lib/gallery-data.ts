@@ -47,6 +47,8 @@ import study4 from "@/assets/seo-gallery/study4.jpeg";
 import ceiling1 from "@/assets/seo-gallery/ceiling1.jpeg";
 import ceiling2 from "@/assets/seo-gallery/ceiling2.jpeg";
 import ceiling3 from "@/assets/seo-gallery/ceiling3.jpeg";
+import dressing1 from "@/assets/seo-gallery/dressing1.jpeg";
+import dressing2 from "@/assets/seo-gallery/dressing2.jpeg";
 
 export type GalleryItem =
   | {
@@ -165,6 +167,14 @@ export const GALLERY_CATEGORIES: GalleryCategory[] = [
       { src: ceiling1, alt: "Designer gypsum false ceiling with warm cove lighting" },
       { src: ceiling2, alt: "Living room false ceiling with recessed spotlights" },
       { src: ceiling3, alt: "Modern multi-level false ceiling design" },
+    ],
+  },
+  {
+    id: "dressing-vanity",
+    label: "Dressing & Vanity",
+    items: [
+      { src: dressing1, alt: "Custom dressing unit with backlit mirror and fluted paneling" },
+      { src: dressing2, alt: "Modern vanity mirror and storage drawers" },
     ],
   },
 ];
