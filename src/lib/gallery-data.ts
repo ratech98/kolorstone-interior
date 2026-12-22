@@ -36,6 +36,10 @@ import pooja7 from "@/assets/seo-gallery/pooja7.png";
 import pooja8 from "@/assets/seo-gallery/pooja8.png";
 import pooja9 from "@/assets/seo-gallery/pooja9.png";
 import pooja10 from "@/assets/seo-gallery/pooja10.jpeg";
+import dining1 from "@/assets/seo-gallery/dining1.png";
+import dining2 from "@/assets/seo-gallery/dining2.png";
+import dining3 from "@/assets/seo-gallery/dining3.jpeg";
+import crockery1 from "@/assets/seo-gallery/crockery1.jpeg";
 
 export type GalleryItem =
   | {
@@ -125,6 +129,16 @@ export const GALLERY_CATEGORIES: GalleryCategory[] = [
       { src: pooja8, alt: "Backlit Om panel pooja mandir" },
       { src: pooja9, alt: "Fluted wood pooja room interior" },
       { src: pooja10, alt: "Dedicated pooja room with glass shutters" },
+    ],
+  },
+  {
+    id: "dining-crockery",
+    label: "Dining & Crockery",
+    items: [
+      { src: dining1, alt: "Modern dining room interior with lighting" },
+      { src: dining2, alt: "Dining space with custom crockery unit" },
+      { src: dining3, alt: "Family dining area with pendant lights" },
+      { src: crockery1, alt: "Glass-front crockery display unit with LED lighting" },
     ],
   },
 ];
