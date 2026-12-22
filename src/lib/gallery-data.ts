@@ -26,6 +26,16 @@ import tvunit3 from "@/assets/seo-gallery/tvunit3.png";
 import tvunit4 from "@/assets/seo-gallery/tvunit4.png";
 import tvunit5 from "@/assets/seo-gallery/tvunit5.png";
 import tvunit6 from "@/assets/seo-gallery/tvunit6.png";
+import pooja1 from "@/assets/seo-gallery/pooja1.jpeg";
+import pooja2 from "@/assets/seo-gallery/pooja2.png";
+import pooja3 from "@/assets/seo-gallery/pooja3.png";
+import pooja4 from "@/assets/seo-gallery/pooja4.png";
+import pooja5 from "@/assets/seo-gallery/pooja5.png";
+import pooja6 from "@/assets/seo-gallery/pooja6.png";
+import pooja7 from "@/assets/seo-gallery/pooja7.png";
+import pooja8 from "@/assets/seo-gallery/pooja8.png";
+import pooja9 from "@/assets/seo-gallery/pooja9.png";
+import pooja10 from "@/assets/seo-gallery/pooja10.jpeg";
 
 export type GalleryItem =
   | {
@@ -99,6 +109,22 @@ export const GALLERY_CATEGORIES: GalleryCategory[] = [
       { src: tvunit4, alt: "Feature wall TV unit with storage" },
       { src: tvunit5, alt: "Modern entertainment wall unit" },
       { src: tvunit6, alt: "Wood and marble TV console design" },
+    ],
+  },
+  {
+    id: "pooja",
+    label: "Pooja Rooms",
+    items: [
+      { src: pooja1, alt: "Traditional pooja room with wooden mandir" },
+      { src: pooja2, alt: "Pooja unit with CNC jaali doors" },
+      { src: pooja3, alt: "Modern pooja cabinet with warm backlighting" },
+      { src: pooja4, alt: "Compact wall-mounted pooja mandir" },
+      { src: pooja5, alt: "Wooden pooja room with brass bell accents" },
+      { src: pooja6, alt: "Pooja unit with drawers and storage" },
+      { src: pooja7, alt: "Contemporary pooja room design" },
+      { src: pooja8, alt: "Backlit Om panel pooja mandir" },
+      { src: pooja9, alt: "Fluted wood pooja room interior" },
+      { src: pooja10, alt: "Dedicated pooja room with glass shutters" },
     ],
   },
 ];
