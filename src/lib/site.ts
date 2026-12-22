@@ -2,7 +2,9 @@
 export const SITE = {
   name: "Kolorstones Home Interiors",
   shortName: "Kolorstones",
-  url: process.env.NEXT_PUBLIC_SITE_URL,
+  url:
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    "https://www.kolorstonesinteriorsthanjavur.com",
   description:
     "Kolorstones Home Interiors is a Thanjavur interior design studio creating homes and workplaces that balance function, craft and personal style.",
   whatsapp: "919159115197", // digits only with country code
