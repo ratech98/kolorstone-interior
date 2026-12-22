@@ -27,10 +27,17 @@ import tvunit4 from "@/assets/seo-gallery/tvunit4.png";
 import tvunit5 from "@/assets/seo-gallery/tvunit5.png";
 import tvunit6 from "@/assets/seo-gallery/tvunit6.png";
 
-export interface GalleryItem {
-  src: StaticImageData;
-  alt: string;
-}
+export type GalleryItem =
+  | {
+      type?: "image";
+      src: StaticImageData;
+      alt: string;
+    }
+  | {
+      type: "video";
+      videoSrc: string;
+      alt: string;
+    };
 
 export interface GalleryCategory {
   id: string;
@@ -43,6 +50,16 @@ export const GALLERY_CATEGORIES: GalleryCategory[] = [
     id: "kitchens",
     label: "Modular Kitchens",
     items: [
+      {
+        type: "video",
+        videoSrc: "/videos/kitchen-walkthrough1.mp4",
+        alt: "Modular kitchen walkthrough with tandem drawers, wicker baskets & hydraulic lift-up cabinets",
+      },
+      {
+        type: "video",
+        videoSrc: "/videos/kitchen-walkthrough2.mp4",
+        alt: "Modular kitchen walkthrough with G-profile cabinets, Hettich wicker basket & tall pantry",
+      },
       { src: kitchen1, alt: "L-shaped modular kitchen with overhead storage" },
       { src: kitchen2, alt: "Island modular kitchen with breakfast counter" },
       { src: kitchen3, alt: "Modern modular kitchen with chimney and hob" },

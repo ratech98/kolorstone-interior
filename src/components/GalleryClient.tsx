@@ -48,12 +48,23 @@ export default function GalleryClient() {
             key={`${activeCategory.id}-${idx}`}
             className="break-inside-avoid rounded-2xl overflow-hidden shadow-md bg-[#EFECE6] group"
           >
-            <Image
-              src={item.src}
-              alt={item.alt}
-              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-              className="w-full h-auto block transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
-            />
+            {item.type === "video" ? (
+              <video
+                src={item.videoSrc}
+                controls
+                playsInline
+                preload="metadata"
+                aria-label={item.alt}
+                className="w-full h-auto block"
+              />
+            ) : (
+              <Image
+                src={item.src}
+                alt={item.alt}
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                className="w-full h-auto block transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
+              />
+            )}
           </div>
         ))}
       </div>
