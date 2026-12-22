@@ -16,6 +16,16 @@ import bedroom8 from "@/assets/seo-gallery/bedroom8.jpeg";
 import bedroom9 from "@/assets/seo-gallery/bedroom9.png";
 import wardrobe1 from "@/assets/seo-gallery/wardrobe1.png";
 import wardrobe2 from "@/assets/seo-gallery/wardrobe2.png";
+import living1 from "@/assets/seo-gallery/living1.png";
+import living2 from "@/assets/seo-gallery/living2.jpeg";
+import living3 from "@/assets/seo-gallery/living3.jpeg";
+import living4 from "@/assets/seo-gallery/living4.jpeg";
+import tvunit1 from "@/assets/seo-gallery/tvunit1.png";
+import tvunit2 from "@/assets/seo-gallery/tvunit2.png";
+import tvunit3 from "@/assets/seo-gallery/tvunit3.png";
+import tvunit4 from "@/assets/seo-gallery/tvunit4.png";
+import tvunit5 from "@/assets/seo-gallery/tvunit5.png";
+import tvunit6 from "@/assets/seo-gallery/tvunit6.png";
 
 export interface GalleryItem {
   src: StaticImageData;
@@ -56,6 +66,22 @@ export const GALLERY_CATEGORIES: GalleryCategory[] = [
       { src: wardrobe2, alt: "Custom wardrobe with loft storage" },
       { src: bedroom3, alt: "Cozy bedroom with sliding wardrobe" },
       { src: bedroom9, alt: "Contemporary bedroom with cove lighting" },
+    ],
+  },
+  {
+    id: "living-tv",
+    label: "Living & TV Units",
+    items: [
+      { src: living1, alt: "Modern living room interior" },
+      { src: tvunit1, alt: "Fluted panel TV unit with backlit marble" },
+      { src: living2, alt: "Living room with decorative partition" },
+      { src: tvunit2, alt: "Floating TV console with warm cove lighting" },
+      { src: living3, alt: "Spacious contemporary living area" },
+      { src: tvunit3, alt: "Minimalist TV unit and display shelves" },
+      { src: living4, alt: "Living room entrance and seating layout" },
+      { src: tvunit4, alt: "Feature wall TV unit with storage" },
+      { src: tvunit5, alt: "Modern entertainment wall unit" },
+      { src: tvunit6, alt: "Wood and marble TV console design" },
     ],
   },
 ];
