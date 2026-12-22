@@ -40,6 +40,10 @@ import dining1 from "@/assets/seo-gallery/dining1.png";
 import dining2 from "@/assets/seo-gallery/dining2.png";
 import dining3 from "@/assets/seo-gallery/dining3.jpeg";
 import crockery1 from "@/assets/seo-gallery/crockery1.jpeg";
+import study1 from "@/assets/seo-gallery/study1.jpeg";
+import study2 from "@/assets/seo-gallery/study2.jpeg";
+import study3 from "@/assets/seo-gallery/study3.jpeg";
+import study4 from "@/assets/seo-gallery/study4.jpeg";
 
 export type GalleryItem =
   | {
@@ -139,6 +143,16 @@ export const GALLERY_CATEGORIES: GalleryCategory[] = [
       { src: dining2, alt: "Dining space with custom crockery unit" },
       { src: dining3, alt: "Family dining area with pendant lights" },
       { src: crockery1, alt: "Glass-front crockery display unit with LED lighting" },
+    ],
+  },
+  {
+    id: "study-office",
+    label: "Study & Home Office",
+    items: [
+      { src: study1, alt: "Custom study table with overhead bookshelves" },
+      { src: study2, alt: "Compact bedroom study corner" },
+      { src: study3, alt: "Modern home office desk and storage" },
+      { src: study4, alt: "Ergonomic study and workstation setup" },
     ],
   },
 ];
