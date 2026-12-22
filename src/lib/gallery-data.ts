@@ -44,6 +44,9 @@ import study1 from "@/assets/seo-gallery/study1.jpeg";
 import study2 from "@/assets/seo-gallery/study2.jpeg";
 import study3 from "@/assets/seo-gallery/study3.jpeg";
 import study4 from "@/assets/seo-gallery/study4.jpeg";
+import ceiling1 from "@/assets/seo-gallery/ceiling1.jpeg";
+import ceiling2 from "@/assets/seo-gallery/ceiling2.jpeg";
+import ceiling3 from "@/assets/seo-gallery/ceiling3.jpeg";
 
 export type GalleryItem =
   | {
@@ -153,6 +156,15 @@ export const GALLERY_CATEGORIES: GalleryCategory[] = [
       { src: study2, alt: "Compact bedroom study corner" },
       { src: study3, alt: "Modern home office desk and storage" },
       { src: study4, alt: "Ergonomic study and workstation setup" },
+    ],
+  },
+  {
+    id: "ceilings",
+    label: "False Ceilings",
+    items: [
+      { src: ceiling1, alt: "Designer gypsum false ceiling with warm cove lighting" },
+      { src: ceiling2, alt: "Living room false ceiling with recessed spotlights" },
+      { src: ceiling3, alt: "Modern multi-level false ceiling design" },
     ],
   },
 ];
