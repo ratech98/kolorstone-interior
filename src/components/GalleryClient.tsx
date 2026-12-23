@@ -6,11 +6,17 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { GALLERY_CATEGORIES } from "@/lib/gallery-data";
 
 export default function GalleryClient() {
-  const [activeId, setActiveId] = useState(GALLERY_CATEGORIES[0].id);
+  const [activeId, setActiveId] = useState("all");
   const tabsRef = useRef<HTMLDivElement>(null);
 
+  const allItems = GALLERY_CATEGORIES.flatMap((cat) => cat.items);
+  const tabs = [
+    { id: "all", label: "All", items: allItems },
+    ...GALLERY_CATEGORIES,
+  ];
+
   const activeCategory =
-    GALLERY_CATEGORIES.find((cat) => cat.id === activeId) ?? GALLERY_CATEGORIES[0];
+    tabs.find((cat) => cat.id === activeId) ?? tabs[0];
 
   const scrollTabs = (direction: "left" | "right") => {
     tabsRef.current?.scrollBy({
@@ -36,7 +42,7 @@ export default function GalleryClient() {
           ref={tabsRef}
           className="flex flex-1 flex-nowrap items-center justify-start gap-3 overflow-x-auto py-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
-          {GALLERY_CATEGORIES.map((cat) => {
+          {tabs.map((cat) => {
             const isActive = cat.id === activeId;
             return (
               <button
