@@ -49,7 +49,7 @@ export default async function KeywordSeoPage({ params }: Props) {
   return (
     <main
       id="main"
-      className="min-h-screen bg-[#FAFAFA] font-satoshi flex flex-col pt-24 sm:pt-28 lg:pt-32 pb-20 lg:pb-24"
+      className="min-h-screen bg-[#FAFAFA] font-satoshi flex flex-col pt-32 sm:pt-32 lg:pt-36 pb-20 lg:pb-24"
     >
       <section className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-16">
         <div className="flex flex-col lg:flex-row gap-8 sm:gap-10 lg:gap-16 items-start">
