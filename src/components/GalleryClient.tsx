@@ -1,44 +1,77 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Image from "next/image";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { GALLERY_CATEGORIES } from "@/lib/gallery-data";
 
 export default function GalleryClient() {
   const [activeId, setActiveId] = useState(GALLERY_CATEGORIES[0].id);
+  const tabsRef = useRef<HTMLDivElement>(null);
+
   const activeCategory =
     GALLERY_CATEGORIES.find((cat) => cat.id === activeId) ?? GALLERY_CATEGORIES[0];
 
+  const scrollTabs = (direction: "left" | "right") => {
+    tabsRef.current?.scrollBy({
+      left: direction === "left" ? -260 : 260,
+      behavior: "smooth",
+    });
+  };
+
   return (
     <div className="w-full">
-      {/* Category Tabs */}
-      <div className="flex flex-nowrap items-center justify-start sm:justify-center gap-3 mb-12 overflow-x-auto pb-2 -mx-2 px-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-        {GALLERY_CATEGORIES.map((cat) => {
-          const isActive = cat.id === activeId;
-          return (
-            <button
-              key={cat.id}
-              type="button"
-              onClick={() => setActiveId(cat.id)}
-              className={`inline-flex shrink-0 whitespace-nowrap items-center gap-2.5 px-5 py-2.5 rounded-xl text-sm font-medium transition-all cursor-pointer ${
-                isActive
-                  ? "bg-[#3F6A80] text-white shadow-md shadow-[#3F6A80]/20"
-                  : "bg-white text-[#14120f] border border-gray-200 hover:border-[#3F6A80]/40"
-              }`}
-            >
-              <span>{cat.label}</span>
-              <span
-                className={`inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-semibold ${
+      {/* Category Tabs with Desktop Left/Right Scroll Arrows */}
+      <div className="relative flex items-center gap-2 mb-12">
+        <button
+          type="button"
+          onClick={() => scrollTabs("left")}
+          aria-label="Scroll categories left"
+          className="hidden sm:inline-flex shrink-0 items-center justify-center w-9 h-9 rounded-full bg-white border border-gray-200 text-[#14120f] hover:border-[#3F6A80] hover:text-[#3F6A80] shadow-xs transition-colors cursor-pointer"
+        >
+          <ChevronLeft className="w-4 h-4" />
+        </button>
+
+        <div
+          ref={tabsRef}
+          className="flex flex-1 flex-nowrap items-center justify-start gap-3 overflow-x-auto py-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        >
+          {GALLERY_CATEGORIES.map((cat) => {
+            const isActive = cat.id === activeId;
+            return (
+              <button
+                key={cat.id}
+                type="button"
+                onClick={() => setActiveId(cat.id)}
+                className={`inline-flex shrink-0 whitespace-nowrap items-center gap-2.5 px-5 py-2.5 rounded-xl text-sm font-medium transition-all cursor-pointer ${
                   isActive
-                    ? "bg-white text-[#3F6A80]"
-                    : "bg-[#3F6A80] text-white"
+                    ? "bg-[#3F6A80] text-white shadow-md shadow-[#3F6A80]/20"
+                    : "bg-white text-[#14120f] border border-gray-200 hover:border-[#3F6A80]/40"
                 }`}
               >
-                {cat.items.length}
-              </span>
-            </button>
-          );
-        })}
+                <span>{cat.label}</span>
+                <span
+                  className={`inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-semibold ${
+                    isActive
+                      ? "bg-white text-[#3F6A80]"
+                      : "bg-[#3F6A80] text-white"
+                  }`}
+                >
+                  {cat.items.length}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+
+        <button
+          type="button"
+          onClick={() => scrollTabs("right")}
+          aria-label="Scroll categories right"
+          className="hidden sm:inline-flex shrink-0 items-center justify-center w-9 h-9 rounded-full bg-white border border-gray-200 text-[#14120f] hover:border-[#3F6A80] hover:text-[#3F6A80] shadow-xs transition-colors cursor-pointer"
+        >
+          <ChevronRight className="w-4 h-4" />
+        </button>
       </div>
 
       {/* Responsive Bento / Masonry Grid (no cropping, preserves natural aspect ratios) */}
