@@ -14,8 +14,8 @@ export default function WhyChooseUs() {
           </AnimatedText>
           <AnimatedText delay={0.2}>
             <p className="text-[#5E5E5E] text-lg md:text-xl max-w-2xl mx-auto font-light">
-              We believe in creating spaces that are not only beautiful but also
-              deeply personal and functional.
+              What homeowners across Thanjavur and nearby towns value most when
+              working with Kolorstones.
             </p>
           </AnimatedText>
         </div>
