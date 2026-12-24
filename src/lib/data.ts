@@ -16,14 +16,22 @@ export const PROJECTS: Project[] = [
 ];
 
 export const WHY: [string, string, string][] = [
-  ["3D Designs Before Work Starts", "See your kitchen, wardrobes, and rooms in clear 3D renders and approve every detail before a single board is cut.", "M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"],
-  ["BWR Ply & Branded Hardware", "We build with moisture-resistant BWR plywood, HDHMR shutters, and soft-close fittings suited for daily Indian use.", "M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"],
-  ["Honest, Itemized Quotes", "Every quote lists exact dimensions, materials, and finishes upfront — with zero hidden add-ons mid-project.", "M4 5h16v11H8l-4 4V5z"],
-  ["Single-Window Execution", "From civil tweaks and false ceilings to carpentry, electricals, and painting, one team handles everything.", "M4 12h16M14 6l6 6-6 6"],
-  ["On-Time Handover", "We work to a committed schedule with regular site updates so your home is ready for your move-in date.", "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5"],
-  ["Local Studio & Support", "Based in Nanjikottai, Thanjavur, our team is always nearby for site visits, material selection, and after-sales care.", "M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M17 11a2.5 2.5 0 1 0 0-5M17 14c2.5 0 4 2 4 5"],
+  ["Personalized Design", "Every space is designed around your lifestyle, taste and requirements.", "M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"],
+  ["Attention to Detail", "We focus on the details that transform an ordinary space into something exceptional.", "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5"],
+  ["Quality Materials", "We work with carefully selected materials and finishes.", "M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"],
+  ["End-to-End Service", "From concept and planning to execution, we guide you through the process.", "M4 12h16M14 6l6 6-6 6"],
+  ["Transparent Process", "Clear communication and planning throughout your project.", "M4 5h16v11H8l-4 4V5z"],
+  ["Experienced Team", "A creative team focused on delivering functional and beautiful spaces.", "M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M17 11a2.5 2.5 0 1 0 0-5M17 14c2.5 0 4 2 4 5"],
 ];
-
+//New
+// export const WHY: [string, string, string][] = [
+//   ["3D Designs Before Work Starts", "See your kitchen, wardrobes, and rooms in clear 3D renders and approve every detail before a single board is cut.", "M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"],
+//   ["BWR Ply & Branded Hardware", "We build with moisture-resistant BWR plywood, HDHMR shutters, and soft-close fittings suited for daily Indian use.", "M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"],
+//   ["Honest, Itemized Quotes", "Every quote lists exact dimensions, materials, and finishes upfront — with zero hidden add-ons mid-project.", "M4 5h16v11H8l-4 4V5z"],
+//   ["Single-Window Execution", "From civil tweaks and false ceilings to carpentry, electricals, and painting, one team handles everything.", "M4 12h16M14 6l6 6-6 6"],
+//   ["On-Time Handover", "We work to a committed schedule with regular site updates so your home is ready for your move-in date.", "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5"],
+//   ["Local Studio & Support", "Based in Nanjikottai, Thanjavur, our team is always nearby for site visits, material selection, and after-sales care.", "M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M17 11a2.5 2.5 0 1 0 0-5M17 14c2.5 0 4 2 4 5"],
+// ];
 export const STEPS = ["Consultation", "Site Visit", "Concept & Design", "Material Selection", "Execution", "Final Handover"];
 
 export type Review = { name: string; type: string; stars: number; text: string };

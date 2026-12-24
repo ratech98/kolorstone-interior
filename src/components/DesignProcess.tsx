@@ -6,7 +6,7 @@ import AnimatedText from "@/components/AnimatedText";
 const processSteps = [
   {
     title: "Consultation",
-    desc: "We discuss your vision, requirements, and budget.",
+    desc: "Share your floor plan, family needs, and target budget with our designers.",
     pos: "left-[1%] top-[30%]",
     textOffset: "bottom-6 left-[-20px] lg:left-[-40px]",
     color: "text-[#464CC8]",
@@ -14,7 +14,7 @@ const processSteps = [
   },
   {
     title: "Site Visit",
-    desc: "Detailed measurement and assessment of your space.",
+    desc: "Our engineer visits your home for exact room and plumbing measurements.",
     pos: "left-[23%] top-[70%]",
     textOffset: "top-6 left-[-20px] lg:left-[-40px]",
     color: "text-[#2860b2]",
@@ -22,7 +22,7 @@ const processSteps = [
   },
   {
     title: "Concept & Design",
-    desc: "Creating layouts, 3D views, and finalising.",
+    desc: "Review 2D layouts and realistic 3D views until every room feels right.",
     pos: "left-[41%] top-[30%]",
     textOffset: "bottom-6 left-[-20px] lg:left-[-40px]",
     color: "text-[#009987]",
@@ -30,7 +30,7 @@ const processSteps = [
   },
   {
     title: "Material Selection",
-    desc: "Choosing finishes and materials.",
+    desc: "Pick BWR ply, laminates, acrylics, and hardware at our Nanjikottai studio.",
     pos: "left-[59%] top-[70%]",
     textOffset: "top-6 left-[-20px] lg:left-[-40px]",
     color: "text-[#60b566]",
@@ -38,7 +38,7 @@ const processSteps = [
   },
   {
     title: "Execution",
-    desc: "Our expert team brings the design to life on site.",
+    desc: "Factory-finished woodwork, false ceiling, and electricals installed on site.",
     pos: "left-[77%] top-[30%]",
     textOffset: "bottom-6 left-[-20px] lg:left-[-40px]",
     color: "text-[#BFD146]",
@@ -46,7 +46,7 @@ const processSteps = [
   },
   {
     title: "Final Handover",
-    desc: "Thorough quality check and delivery.",
+    desc: "Room-by-room quality check, deep cleaning, and key handover on schedule.",
     pos: "right-[1%] top-[70%]",
     textOffset: "top-6 right-[-10px] lg:right-[-20px] text-right",
     color: "text-[#464CC8]",
