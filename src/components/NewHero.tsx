@@ -153,20 +153,24 @@ export default function NewHero() {
         </div>
 
         {/* Right Side: Typography */}
-        <div className="w-full lg:w-1/2 flex flex-col justify-end lg:justify-center items-center lg:items-start text-center lg:text-left relative z-10 px-6 h-full mt-auto lg:mt-0">
+        <div className="w-full lg:w-1/2 flex flex-col justify-end lg:justify-center items-center lg:items-start text-center lg:text-left relative z-10 px-16 h-full mt-auto lg:mt-0">
           <AnimatedText animateOnLoad={true}>
             {/* <h1 className="text-4xl sm:text-5xl lg:text-6xl font-medium text-white lg:text-black leading-[1.1] mb-6 drop-shadow-lg lg:drop-shadow-none">
               Spaces Designed To <br className="hidden lg:block" /> Feel Like
               Home.
             </h1> */}
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-medium text-white lg:text-black leading-[1.1] mb-6 drop-shadow-lg lg:drop-shadow-none">
+            <p className="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-white/80 lg:text-[#3F6A80] mb-3">
               Kolorstones Home Interiors
+            </p>
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-medium text-white lg:text-black leading-[1.1] mb-6 drop-shadow-lg lg:drop-shadow-none lg:whitespace-nowrap">
+              Interiors Built Around You.
             </h1>
           </AnimatedText>
           <AnimatedText animateOnLoad={true} delay={0.2}>
             <p className="text-white/90 lg:text-[#5E5E5E] text-base md:text-lg mb-10 max-w-lg leading-relaxed drop-shadow-md lg:drop-shadow-none">
-              Thoughtfully designed interiors that combine functionality,
-              elegance, and your personal style.
+              From modular kitchens and wardrobes to complete home interiors in
+              Thanjavur — designed with clear 3D plans, honest materials, and
+              on-time handover.
             </p>
           </AnimatedText>
           <AnimatedText
