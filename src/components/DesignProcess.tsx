@@ -3,6 +3,57 @@ import React, { useRef, useState, useEffect } from "react";
 import { motion, useInView, useScroll, useTransform } from "framer-motion";
 import AnimatedText from "@/components/AnimatedText";
 
+//Old
+// const processSteps = [
+//   {
+//     title: "Consultation",
+//     desc: "We discuss your vision, requirements, and budget.",
+//     pos: "left-[1%] top-[30%]",
+//     textOffset: "bottom-6 left-[-20px] lg:left-[-40px]",
+//     color: "text-[#464CC8]",
+//     bgColor: "bg-[#464CC8]",
+//   },
+//   {
+//     title: "Site Visit",
+//     desc: "Detailed measurement and assessment of your space.",
+//     pos: "left-[23%] top-[70%]",
+//     textOffset: "top-6 left-[-20px] lg:left-[-40px]",
+//     color: "text-[#2860b2]",
+//     bgColor: "bg-[#2860b2]",
+//   },
+//   {
+//     title: "Concept & Design",
+//     desc: "Creating layouts, 3D views, and finalising.",
+//     pos: "left-[41%] top-[30%]",
+//     textOffset: "bottom-6 left-[-20px] lg:left-[-40px]",
+//     color: "text-[#009987]",
+//     bgColor: "bg-[#009987]",
+//   },
+//   {
+//     title: "Material Selection",
+//     desc: "Choosing finishes and materials.",
+//     pos: "left-[59%] top-[70%]",
+//     textOffset: "top-6 left-[-20px] lg:left-[-40px]",
+//     color: "text-[#60b566]",
+//     bgColor: "bg-[#60b566]",
+//   },
+//   {
+//     title: "Execution",
+//     desc: "Our expert team brings the design to life on site.",
+//     pos: "left-[77%] top-[30%]",
+//     textOffset: "bottom-6 left-[-20px] lg:left-[-40px]",
+//     color: "text-[#BFD146]",
+//     bgColor: "bg-[#BFD146]",
+//   },
+//   {
+//     title: "Final Handover",
+//     desc: "Thorough quality check and delivery.",
+//     pos: "right-[1%] top-[70%]",
+//     textOffset: "top-6 right-[-10px] lg:right-[-20px] text-right",
+//     color: "text-[#464CC8]",
+//     bgColor: "bg-[#464CC8]",
+//   },
+// ];
 const processSteps = [
   {
     title: "Consultation",

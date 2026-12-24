@@ -23,7 +23,6 @@ export const WHY: [string, string, string][] = [
   ["Transparent Process", "Clear communication and planning throughout your project.", "M4 5h16v11H8l-4 4V5z"],
   ["Experienced Team", "A creative team focused on delivering functional and beautiful spaces.", "M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M17 11a2.5 2.5 0 1 0 0-5M17 14c2.5 0 4 2 4 5"],
 ];
-//New
 // export const WHY: [string, string, string][] = [
 //   ["3D Designs Before Work Starts", "See your kitchen, wardrobes, and rooms in clear 3D renders and approve every detail before a single board is cut.", "M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"],
 //   ["BWR Ply & Branded Hardware", "We build with moisture-resistant BWR plywood, HDHMR shutters, and soft-close fittings suited for daily Indian use.", "M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"],
