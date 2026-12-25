@@ -2,7 +2,7 @@
 // import Link from "next/link";
 // import Nav from "@/components/Nav";
 // import Footer from "@/components/Footer";
-// import Faq from "@/components/Faq";
+import Faq from "@/components/Faq";
 // import ProjectGallery from "@/components/ProjectGallery";
 // import Reviews from "@/components/Reviews";
 // import Hero from "@/components/Hero";
@@ -14,6 +14,7 @@
 //   ServicesSection,
 //   WhySection,
 // import { HOME_FAQS, PROJECTS, REVIEWS } from "@/lib/data";
+import { HOME_FAQS } from "@/lib/data";
 
 import NewHero from "@/components/NewHero";
 import OurWork from "@/components/OurWork";
@@ -32,6 +33,7 @@ export default function Home() {
         <WhyChooseUs />
         <DesignProcess />
         <Reviews reviews={REVIEWS} />
+         <Faq faqs={HOME_FAQS} />
       </main>
         
         {/* OLD PAGE CONTENT COMMENTED OUT BELOW */}
