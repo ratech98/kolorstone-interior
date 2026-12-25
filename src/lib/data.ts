@@ -23,15 +23,15 @@ import ceiling1 from "@/assets/seo-gallery/ceiling1.jpeg";
 import dressing1 from "@/assets/seo-gallery/dressing1.jpeg";
 
 export type Project = {
-  name: string; place: string; style: string; cat: string; desc: string; imgs: (string | StaticImageData)[]; alt: string;
+  name: string; place: string; style: string; cat: string; tabId?: string; desc: string; imgs: (string | StaticImageData)[]; alt: string;
 };
 
 export const PROJECTS: Project[] = [
-  { name: "Modern Minimalist Residence", place: "Thanjavur", style: "Contemporary • Residential", cat: "Living Room", desc: "A calm, light-filled living space with warm timber and soft textures.", imgs: [living1, living2, living3], alt: "Modern minimalist living room interior in Thanjavur" },
-  { name: "The Quiet Suite", place: "Trichy", style: "Warm Modern • Residential", cat: "Bedroom", desc: "A restful master bedroom layered in neutral tones and tactile fabrics.", imgs: [bedroom5, bedroom1, bedroom8], alt: "Neutral master bedroom interior in Trichy" },
-  { name: "Handle-less Kitchen", place: "Kumbakonam", style: "Minimal • Residential", cat: "Kitchen", desc: "A clean modular kitchen planned for daily cooking and effortless storage.", imgs: [kitchen1, kitchen2, kitchen11], alt: "Modern modular kitchen in Kumbakonam" },
-  { name: "Pooja Room & Mandir", place: "Thanjavur", style: "Traditional Modern • Residential", cat: "Pooja Room", desc: "A serene pooja space with CNC jaali doors, warm backlighting, and custom storage.", imgs: [pooja1, pooja2, pooja3], alt: "Custom pooja room and mandir interior in Thanjavur" },
-  { name: "Studio Workspace", place: "Chennai", style: "Modern • Office", cat: "Office", desc: "A focused, well-lit workplace that supports concentration and collaboration.", imgs: [study4, study1, study3], alt: "Modern office interior design" },
+  { name: "Modern Minimalist Residence", place: "Thanjavur", style: "Contemporary • Residential", cat: "Living & TV Units", tabId: "living-tv", desc: "A calm, light-filled living space with warm timber and soft textures.", imgs: [living1, living2, living3], alt: "Modern minimalist living room interior in Thanjavur" },
+  { name: "The Quiet Suite", place: "Trichy", style: "Warm Modern • Residential", cat: "Bedrooms & Wardrobes", tabId: "bedrooms", desc: "A restful master bedroom layered in neutral tones and tactile fabrics.", imgs: [bedroom5, bedroom1, bedroom8], alt: "Neutral master bedroom interior in Trichy" },
+  { name: "Handle-less Kitchen", place: "Kumbakonam", style: "Minimal • Residential", cat: "Modular Kitchens", tabId: "kitchens", desc: "A clean modular kitchen planned for daily cooking and effortless storage.", imgs: [kitchen1, kitchen2, kitchen11], alt: "Modern modular kitchen in Kumbakonam" },
+  { name: "Pooja Room & Mandir", place: "Thanjavur", style: "Traditional Modern • Residential", cat: "Pooja Rooms", tabId: "pooja", desc: "A serene pooja space with CNC jaali doors, warm backlighting, and custom storage.", imgs: [pooja1, pooja2, pooja3], alt: "Custom pooja room and mandir interior in Thanjavur" },
+  { name: "Studio Workspace", place: "Chennai", style: "Modern • Office", cat: "Study & Home Office", tabId: "study-office", desc: "A focused, well-lit workplace that supports concentration and collaboration.", imgs: [study4, study1, study3], alt: "Modern office interior design" },
   { name: "The Gold Residence", place: "Coimbatore", style: "Luxury • Residential", cat: "Luxury Interior", desc: "Rich materials, brass detailing and custom joinery throughout a premium home.", imgs: [pooja1, tvunit1, ceiling1], alt: "Luxury home interior with gold accents" },
   { name: "Boutique Retail Space", place: "Madurai", style: "Contemporary • Commercial", cat: "Commercial Interior", desc: "A branded retail interior designed to showcase product and guide the customer.", imgs: [crockery1, pooja2, dressing1], alt: "Boutique commercial interior" },
 ];

@@ -28,8 +28,10 @@ const SlideshowGridItem = ({ project, className }: { project: Project; className
     return () => clearInterval(timer);
   }, [project.imgs.length]);
 
+  const href = project.tabId ? `/services?tab=${project.tabId}` : "/services";
+
   return (
-    <Link href="/projects" className={`block relative rounded-xl overflow-hidden group bg-gray-200 ${className || "w-full h-full"}`}>
+    <Link href={href} className={`block relative rounded-xl overflow-hidden group bg-gray-200 ${className || "w-full h-full"}`}>
       {project.imgs.slice(0, 3).map((img, i) => (
         <Image
           key={i}
@@ -43,7 +45,7 @@ const SlideshowGridItem = ({ project, className }: { project: Project; className
       ))}
       <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 px-4 text-center z-10">
         <span className="text-white font-medium flex items-center gap-2">
-          {project.name}{" "}
+          {project.cat}{" "}
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="shrink-0">
             <path d="M7 17l9.2-9.2M17 17V7H7" />
           </svg>

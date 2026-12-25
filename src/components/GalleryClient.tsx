@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { GALLERY_CATEGORIES } from "@/lib/gallery-data";
@@ -8,6 +8,24 @@ import { GALLERY_CATEGORIES } from "@/lib/gallery-data";
 export default function GalleryClient() {
   const [activeId, setActiveId] = useState("all");
   const tabsRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const tab = new URLSearchParams(window.location.search).get("tab");
+    if (tab && GALLERY_CATEGORIES.some((cat) => cat.id === tab)) {
+      setActiveId(tab);
+    }
+  }, []);
+
+  useEffect(() => {
+    const activeBtn = tabsRef.current?.querySelector<HTMLButtonElement>(
+      `[data-tab-id="${activeId}"]`
+    );
+    activeBtn?.scrollIntoView({
+      behavior: "smooth",
+      inline: "center",
+      block: "nearest",
+    });
+  }, [activeId]);
 
   const allItems = GALLERY_CATEGORIES.flatMap((cat) => cat.items);
   const tabs = [
@@ -47,6 +65,7 @@ export default function GalleryClient() {
             return (
               <button
                 key={cat.id}
+                data-tab-id={cat.id}
                 type="button"
                 onClick={() => setActiveId(cat.id)}
                 className={`inline-flex shrink-0 whitespace-nowrap items-center gap-2.5 px-5 py-2.5 rounded-xl text-sm font-medium transition-all cursor-pointer ${
