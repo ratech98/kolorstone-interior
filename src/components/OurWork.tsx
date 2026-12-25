@@ -10,7 +10,7 @@ export default function OurWork() {
   const containerRef = useRef(null);
 
   const displayProjectsBento = PROJECTS.slice(0, 5);
-  const displayProjectsStack = PROJECTS.slice(0, 4);
+  const displayProjectsStack = PROJECTS.slice(0, 5);
 
   const { scrollYProgress } = useScroll({
     target: containerRef,
@@ -72,7 +72,7 @@ export default function OurWork() {
               i={i}
               project={project}
               progress={scrollYProgress}
-              range={[i * 0.25, 1]}
+              range={[i * 0.2, 1]}
               targetScale={targetScale}
             />
           );

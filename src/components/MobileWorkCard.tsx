@@ -49,6 +49,8 @@ const MobileWorkCard = ({
     return () => clearInterval(timer);
   }, [project.imgs.length]);
 
+  const href = project.tabId ? `/services?tab=${project.tabId}` : "/services";
+
   return (
     <div
       ref={containerRef}
@@ -62,47 +64,31 @@ const MobileWorkCard = ({
         }}
         className="relative w-full max-w-6xl h-[50vh] sm:h-[60vh] bg-white rounded-3xl overflow-hidden shadow-[0_10px_40px_rgba(0,0,0,0.15)] origin-top flex flex-col"
       >
-        <div className="w-full h-full relative bg-gray-200">
-          {project.imgs.slice(0, 3).map((img, idx) => (
-            <Image
-              key={idx}
-              src={img}
-              alt={`${project.alt || project.name} - View ${idx + 1}`}
-              fill
-              className={`object-cover transition-opacity duration-[1500ms] ease-in-out ${
-                idx === currentIndex ? "opacity-100" : "opacity-0"
-              }`}
-            />
-          ))}
-        </div>
+        <Link href={href} className="flex flex-col w-full h-full">
+          <div className="w-full h-full relative bg-gray-200">
+            {project.imgs.slice(0, 3).map((img, idx) => (
+              <Image
+                key={idx}
+                src={img}
+                alt={`${project.alt || project.name} - View ${idx + 1}`}
+                fill
+                className={`object-cover transition-opacity duration-[1500ms] ease-in-out ${
+                  idx === currentIndex ? "opacity-100" : "opacity-0"
+                }`}
+              />
+            ))}
+          </div>
 
-        <div className="w-full p-6 sm:p-8 flex flex-col justify-center bg-white z-10 h-fit">
-          <h3 className="text-2xl sm:text-3xl font-serif text-[#14120f] mb-2 sm:mb-3">
-            {project.name}
-          </h3>
-          <p className="text-[#5E5E5E] text-sm sm:text-base mb-4 sm:mb-6 leading-relaxed line-clamp-3">
-            {project.desc ||
-              "Experience beautifully crafted spaces that blend functionality, elegance, and distinct personal style."}
-          </p>
-          {!hideButton && (
-            <Link
-              href="/projects"
-              className="inline-flex w-fit items-center gap-2 border border-[#3F6A80] text-[#3F6A80] px-5 py-2.5 rounded-full text-sm font-medium hover:bg-[#3F6A80] hover:text-white transition-colors duration-300"
-            >
-              Explore Project
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-              >
-                <path d="M5 12h14M12 5l7 7-7 7" />
-              </svg>
-            </Link>
-          )}
-        </div>
+          <div className="w-full p-6 sm:p-8 flex flex-col justify-center bg-white z-10 h-fit">
+            <h3 className="text-2xl sm:text-3xl font-serif text-[#14120f] mb-2 sm:mb-3">
+              {project.cat}
+            </h3>
+            <p className="text-[#5E5E5E] text-sm sm:text-base leading-relaxed line-clamp-3">
+              {project.desc ||
+                "Experience beautifully crafted spaces that blend functionality, elegance, and distinct personal style."}
+            </p>
+          </div>
+        </Link>
       </motion.div>
     </div>
   );
