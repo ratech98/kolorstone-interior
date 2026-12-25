@@ -140,7 +140,7 @@ export default function ProjectGallery({
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8">
             {p?.imgs.map((s, k) => (
               <div
-                key={s}
+                key={k}
                 className={`relative rounded-2xl md:rounded-[2rem] overflow-hidden bg-white/5 group ${
                   k === 0
                     ? "md:col-span-2 aspect-[4/3] md:aspect-[21/9]"
