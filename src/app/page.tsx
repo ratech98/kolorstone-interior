@@ -18,6 +18,7 @@ import { HOME_FAQS } from "@/lib/data";
 
 import NewHero from "@/components/NewHero";
 import StatsStrip from "@/components/StatsStrip";
+import BrandsWeWorkWith from "@/components/BrandsWeWorkWith";
 import OurWork from "@/components/OurWork";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import DesignProcess from "@/components/DesignProcess";
@@ -31,6 +32,7 @@ export default function Home() {
       <main id="main">
         <NewHero />
         <StatsStrip />
+        <BrandsWeWorkWith />
         <OurWork />
         <WhyChooseUs />
         <DesignProcess />
