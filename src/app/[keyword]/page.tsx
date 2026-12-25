@@ -8,6 +8,7 @@ import ProjectGallery from "@/components/KeywordProjectGallery";
 import { KEYWORD_SEO_PAGES, getKeywordSeo } from "@/lib/keyword-seo";
 import { SITE } from "@/lib/site";
 import { breadcrumbSchema, serviceSchema } from "@/lib/schema";
+import { trackEvent } from "@/lib/analytics";
 
 type Props = {
   params: Promise<{ keyword: string }>;
@@ -81,7 +82,10 @@ export default async function KeywordSeoPage({ params }: Props) {
             <AnimatedText animateOnLoad={true} delay={0.25}>
               <ul className="flex flex-col gap-3 pt-1">
                 {entry.highlights.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-[#5E5E5E] text-sm md:text-base">
+                  <li
+                    key={item}
+                    className="flex items-start gap-3 text-[#5E5E5E] text-sm md:text-base"
+                  >
                     <CheckCircle2 className="w-5 h-5 text-[#3F6A80] shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
@@ -90,14 +94,25 @@ export default async function KeywordSeoPage({ params }: Props) {
             </AnimatedText>
 
             <AnimatedText animateOnLoad={true} delay={0.3}>
-              <div className="pt-2 sm:pt-4">
-                <Link
+              <div className="pt-2 sm:pt-4" >
+                <a
+                  href={`https://wa.me/${SITE.whatsapp}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full sm:w-auto"
+                
+                >
+                  <span className="inline-flex justify-center bg-[#3F6A80] text-white px-8 py-3.5 rounded-full text-sm font-medium tracking-wide hover:bg-[#2e4d5d] transition w-full shadow-lg lg:shadow-none">
+                    ENQUIRY NOW
+                  </span>
+                </a>
+                {/* <Link
                   href="/contact"
                   className="inline-flex items-center gap-3 px-7 py-4 rounded-full bg-[#3F6A80] text-white font-semibold text-sm md:text-base tracking-wide hover:bg-[#325567] transition-colors shadow-lg shadow-[#3F6A80]/20"
                 >
                   <span>Enquire Now</span>
                   <ArrowRight className="w-4 h-4" />
-                </Link>
+                </Link> */}
               </div>
             </AnimatedText>
           </div>
@@ -110,7 +125,11 @@ export default async function KeywordSeoPage({ params }: Props) {
             { name: "Home", path: "/" },
             { name: entry.title, path },
           ]),
-          serviceSchema(entry.title, entry.description, path, ["Thanjavur", "Trichy", "Kumbakonam"]),
+          serviceSchema(entry.title, entry.description, path, [
+            "Thanjavur",
+            "Trichy",
+            "Kumbakonam",
+          ]),
         ]}
       />
     </main>
