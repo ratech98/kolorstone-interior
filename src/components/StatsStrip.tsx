@@ -8,7 +8,7 @@ const STATS = [
 
 export default function StatsStrip() {
   return (
-    <section className="bg-[#f3f3f3] border-y border-black/5 py-12 px-6 font-satoshi">
+    <section className=" bg-[#FAFAFA] py-12 px-6 font-satoshi">
       <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
         {STATS.map((stat, idx) => (
           <AnimatedText key={stat.label} delay={idx * 0.1}>
