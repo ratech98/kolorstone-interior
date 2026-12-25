@@ -28,7 +28,7 @@ export default function OurWork() {
         <div className="text-center">
           <AnimatedText>
             <h2 className="text-4xl md:text-5xl font-serif text-[#14120f] mb-4 lg:mb-6">
-              Featured Projects
+              Our Services
             </h2>
           </AnimatedText>
           <AnimatedText delay={0.2}>

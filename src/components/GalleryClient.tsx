@@ -5,6 +5,54 @@ import Image from "next/image";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { GALLERY_CATEGORIES } from "@/lib/gallery-data";
 
+const TAB_COPY: Record<string, { heading: string; description: string }> = {
+  all: {
+    heading: "Spaces Built Around Everyday Living",
+    description:
+      "Browse our recent modular kitchens, bedrooms, living rooms, pooja units, and custom woodwork across Thanjavur and nearby towns.",
+  },
+  kitchens: {
+    heading: "Modular Kitchens",
+    description:
+      "Planned for daily Indian cooking with BWR waterproof ply, soft-close tandem drawers, and clean chimney-and-hob layouts.",
+  },
+  bedrooms: {
+    heading: "Bedrooms & Wardrobes",
+    description:
+      "Calm sleeping spaces with floor-to-ceiling wardrobes, loft storage, and warm lighting tailored to your room size.",
+  },
+  "living-tv": {
+    heading: "Living & TV Units",
+    description:
+      "Welcoming living rooms with fluted wall panels, concealed wiring, and floating consoles built for family time.",
+  },
+  pooja: {
+    heading: "Pooja Rooms",
+    description:
+      "Quiet prayer spaces featuring CNC jaali doors, warm backlighting, and neat drawers for lamps and pooja essentials.",
+  },
+  "dining-crockery": {
+    heading: "Dining & Crockery",
+    description:
+      "Practical dining areas with glass-front crockery units, warm strip lighting, and easy access from the kitchen.",
+  },
+  "study-office": {
+    heading: "Study & Home Office",
+    description:
+      "Focused work and study corners with custom-width desks, overhead bookshelves, and concealed power points.",
+  },
+  ceilings: {
+    heading: "False Ceilings",
+    description:
+      "Clean gypsum ceilings with warm cove lighting and recessed spotlights that tie each room together.",
+  },
+  "dressing-vanity": {
+    heading: "Dressing & Vanity",
+    description:
+      "Compact vanity units with backlit mirrors and handy drawers for everyday organization.",
+  },
+};
+
 export default function GalleryClient() {
   const [activeId, setActiveId] = useState("all");
   const tabsRef = useRef<HTMLDivElement>(null);
@@ -97,6 +145,16 @@ export default function GalleryClient() {
         >
           <ChevronRight className="w-4 h-4" />
         </button>
+      </div>
+
+      {/* Dynamic Category Heading & Description */}
+      <div className="text-center max-w-3xl mx-auto mb-10">
+        <h1 className="text-3xl md:text-5xl font-serif text-[#14120f] leading-tight mb-3">
+          {(TAB_COPY[activeCategory.id] ?? TAB_COPY.all).heading}
+        </h1>
+        <p className="text-[#5E5E5E] text-base md:text-lg font-light leading-relaxed">
+          {(TAB_COPY[activeCategory.id] ?? TAB_COPY.all).description}
+        </p>
       </div>
 
       {/* Responsive Bento / Masonry Grid (no cropping, preserves natural aspect ratios) */}
