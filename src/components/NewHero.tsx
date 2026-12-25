@@ -226,21 +226,21 @@ export default function NewHero() {
                   ENQUIRY NOW
                 </span>
               </a>
-              <Link
+              {/* <Link
                 href="/gallery"
                 onClick={() =>
                   trackEvent({
                     action: "click",
                     category: "Hero CTA",
-                    label: "Gallery",
+                    label: "Projects",
                   })
                 }
                 className="w-full sm:w-auto"
               >
                 <span className="inline-flex justify-center border border-white lg:border-[#3F6A80] text-white lg:text-[#3F6A80] bg-white/10 lg:bg-transparent backdrop-blur-sm lg:backdrop-blur-none px-8 py-3.5 rounded-full text-sm font-medium tracking-wide hover:bg-white hover:text-[#3F6A80] transition w-full shadow-lg lg:shadow-none">
-                  GALLERY
+                  PROJECTS
                 </span>
-              </Link>
+              </Link> */}
             </div>
           </AnimatedText>
         </div>
