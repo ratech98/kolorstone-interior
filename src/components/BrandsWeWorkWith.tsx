@@ -1,13 +1,30 @@
 import AnimatedText from "@/components/AnimatedText";
 
 const BRANDS = [
-  { name: "Asian Paints", src: "/brands/asian_paints.webp", className: "h-7 md:h-8" },
+  {
+    name: "Asian Paints",
+    src: "/brands/asian_paints.webp",
+    className: "h-7 md:h-8",
+  },
   { name: "Hettich", src: "/brands/hettich.webp", className: "h-7 md:h-8" },
-  { name: "Kohler", src: "/brands/kohler.svg", fallback: "/brands/kohler.webp", className: "h-5 md:h-6" },
+  {
+    name: "Kohler",
+    src: "/brands/kohler.svg",
+    fallback: "/brands/kohler.webp",
+    className: "h-5 md:h-6",
+  },
   { name: "Häfele", src: "/brands/hafele.webp", className: "h-5 md:h-6" },
-  { name: "CenturyPly", src: "/brands/centuryply.webp", className: "h-8 md:h-9" },
+  {
+    name: "CenturyPly",
+    src: "/brands/centuryply.webp",
+    className: "h-8 md:h-9",
+  },
   { name: "Blum", src: "/brands/blum.webp", className: "h-7 md:h-8" },
-  { name: "Saint-Gobain", src: "/brands/saint_gobain.webp", className: "h-9 md:h-10" },
+  {
+    name: "Saint-Gobain",
+    src: "/brands/saint_gobain.webp",
+    className: "h-9 md:h-10",
+  },
   { name: "Greenply", src: "/brands/greenply.webp", className: "h-8 md:h-9" },
   { name: "Siemens", src: "/brands/siemens.webp", className: "h-5 md:h-6" },
 ];
@@ -43,7 +60,7 @@ export default function BrandsWeWorkWith() {
           {marqueeBrands.map((brand, idx) => (
             <div
               key={`${brand.name}-${idx}`}
-              className="flex shrink-0 items-center justify-center px-8 md:px-12 grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+              className="flex shrink-0 items-center justify-center px-8 md:px-12 [@media(hover:hover)]:grayscale [@media(hover:hover)]:opacity-70 [@media(hover:hover)]:hover:grayscale-0 [@media(hover:hover)]:hover:opacity-100 transition-all duration-300"
             >
               <img
                 src={brand.fallback ?? brand.src}
