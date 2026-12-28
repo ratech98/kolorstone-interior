@@ -37,12 +37,12 @@ export const PROJECTS: Project[] = [
 ];
 
 export const WHY: [string, string, string][] = [
-  ["Personalized Design", "Every space is designed around your lifestyle, taste and requirements.", "M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"],
-  ["Attention to Detail", "We focus on the details that transform an ordinary space into something exceptional.", "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5"],
-  ["Quality Materials", "We work with carefully selected materials and finishes.", "M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"],
-  ["End-to-End Service", "From concept and planning to execution, we guide you through the process.", "M4 12h16M14 6l6 6-6 6"],
-  ["Transparent Process", "Clear communication and planning throughout your project.", "M4 5h16v11H8l-4 4V5z"],
-  ["Experienced Team", "A creative team focused on delivering functional and beautiful spaces.", "M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M17 11a2.5 2.5 0 1 0 0-5M17 14c2.5 0 4 2 4 5"],
+  ["Built for Daily Living", "Layouts planned around how your family actually cooks, stores, and moves through each room.", "M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"],
+  ["Moisture-Ready Materials", "We use BWR-grade plywood and branded soft-close hardware that hold up in Tamil Nadu's climate.", "M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"],
+  ["Clear, Upfront Pricing", "You get a room-by-room quote with exact specs before work begins—no surprise add-ons later.", "M4 5h16v11H8l-4 4V5z"],
+  ["One Team, Zero Hassle", "Carpentry, false ceiling, electricals, and painting are coordinated by a single project lead.", "M4 12h16M14 6l6 6-6 6"],
+  ["Committed Timelines", "We stick to an agreed schedule and share regular site photos so you always know where things stand.", "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5"],
+  ["Nearby After-Sales Care", "Our Nanjikottai studio is right around the corner whenever you need an adjustment or support.", "M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M17 11a2.5 2.5 0 1 0 0-5M17 14c2.5 0 4 2 4 5"],
 ];
 // export const WHY: [string, string, string][] = [
 //   ["3D Designs Before Work Starts", "See your kitchen, wardrobes, and rooms in clear 3D renders and approve every detail before a single board is cut.", "M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"],
