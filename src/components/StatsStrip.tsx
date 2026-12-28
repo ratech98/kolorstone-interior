@@ -3,7 +3,7 @@ import AnimatedText from "@/components/AnimatedText";
 const STATS = [
   { value: "7+", label: "Years of Experience" },
   { value: "70+", label: "Happy Clients" },
-  { value: "58+", label: "Successful Projects" },
+  { value: "150+", label: "Successful Projects" },
 ];
 
 export default function StatsStrip() {

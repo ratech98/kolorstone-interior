@@ -16,7 +16,8 @@ import Faq from "@/components/Faq";
 // import { HOME_FAQS, PROJECTS, REVIEWS } from "@/lib/data";
 import { HOME_FAQS } from "@/lib/data";
 
-import NewHero from "@/components/NewHero";
+// import NewHero from "@/components/NewHero";
+import VideoHero from "@/components/VideoHero";
 import StatsStrip from "@/components/StatsStrip";
 import BrandsWeWorkWith from "@/components/BrandsWeWorkWith";
 import OurWork from "@/components/OurWork";
@@ -30,7 +31,8 @@ export default function Home() {
   return (
     <>
       <main id="main">
-        <NewHero />
+        {/* <NewHero /> */}
+        <VideoHero />
         <StatsStrip />
         <BrandsWeWorkWith />
         <OurWork />

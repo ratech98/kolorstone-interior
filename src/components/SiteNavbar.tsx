@@ -40,7 +40,7 @@ export default function SiteNavbar() {
         className={`flex items-center justify-between px-8 py-4 z-[90] fixed left-1/2 -translate-x-1/2 transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] border ${
           isScrolled
             ? "top-0 w-full max-w-full bg-white/95 backdrop-blur-lg rounded-none border-gray-200 shadow-md"
-            : `top-8 w-11/12 max-w-7xl backdrop-blur-md rounded-full shadow-sm ${isHomePage ? "bg-[#DEDEDE]/30 border-transparent" : "bg-white/80 border-gray-200/50"}`
+            : `top-8 w-11/12 max-w-7xl backdrop-blur-md rounded-full shadow-md ${isHomePage ? "bg-white/85 border-white/40" : "bg-white/80 border-gray-200/50"}`
         }`}
       >
         <div className="flex items-center">
