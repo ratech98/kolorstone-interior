@@ -1,0 +1,55 @@
+service: default
+runtime: nodejs22
+
+handlers:
+  # Next.js internal assets (MUST be first)
+  - url: /_next/static/(.*)
+    static_files: out/_next/static/\1
+    upload: out/_next/static/(.*)
+
+  # Redirects (must come before static file handlers)
+  # - url: /projects/common
+  #   redirect: /projects
+
+  # Root (must come before generic /(.*) rules)
+  - url: /
+    static_files: out/index.html
+    upload: out/index.html
+
+  # Other static assets (images, fonts, XML/JSON, sitemap, etc.)
+  - url: /(.*\.(png|jpg|jpeg|gif|svg|ico|css|js|webp|woff|woff2|ttf|txt|xml|json|webmanifest))$
+    static_files: out/\1
+    upload: out/(.*)
+
+  # Serve exported HTML for clean URLs (e.g., /About -> out/About.html)
+  - url: /(.+)/
+    static_files: out/\1.html
+    upload: out/(.+)\.html
+
+  - url: /(.+)
+    static_files: out/\1.html
+    upload: out/(.+)\.html
+
+
+# service: default
+# runtime: nodejs20
+
+# handlers:
+#   # Serve all static files (like .js, .css, .png, .html)
+#   - url: /(.*\..+)$
+#     static_files: out/\1
+#     upload: out/(.*\..+)$
+
+#   # Fallback to index.html for anything else (optional)
+#   - url: /
+#     static_files: out/index.html
+#     upload: out/index.html
+
+#   # Rewrite clean URLs (e.g., /Contact → /Contact.html)
+#   - url: /(.*)
+#     static_files: out/\1.html
+#     upload: out/(.*)\.html
+
+
+
+
