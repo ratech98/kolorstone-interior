@@ -1,0 +1,88 @@
+# steps:
+#   - name: 'node:20'
+#     entrypoint: bash
+#     args: ['-c', 'rm -rf node_modules package-lock.json']
+
+#   - name: 'node:20'
+#     entrypoint: npm
+#     args: ['install', '--legacy-peer-deps']
+
+#   - name: 'node:20'
+#     entrypoint: npm
+#     args: ['run', 'build']
+
+#   - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+#     entrypoint: gcloud
+#     args:
+#       - 'app'
+#       - 'deploy'
+#       - '--quiet'
+
+#   - name: "gcr.io/cloud-builders/gcloud"
+#     entrypoint: "bash"
+#     args:
+#       - "-c"
+#       - |
+#         versions=$(gcloud app versions list --service default --sort-by '~VERSION.ID' --format 'value(VERSION.ID)' | sed 1,5d)
+#         for version in $versions; do
+#           gcloud app versions delete "$version" --service default --quiet
+#         done
+
+# timeout: 1200s
+# options:
+#   logging: CLOUD_LOGGING_ONLY
+
+steps:
+  # Clean install
+  - name: "node:22"
+    entrypoint: bash
+    args: ["-c", "rm -rf node_modules package-lock.json"]
+    # args: ["ci"]
+
+  - name: "node:22"
+    entrypoint: npm
+    args: ["install", "--legacy-peer-deps"]
+    # args: ["ci"]
+
+  # Git info injection (optional - make sure the folder exists if used)
+  # - name: "gcr.io/cloud-builders/gcloud"
+  #   entrypoint: "bash"
+  #   args:
+  #     - "-c"
+  #     - |
+  #       mkdir -p ./src/assets
+  #       echo "export const gitInfo = { branch: '$BRANCH_NAME', commit: '$COMMIT_SHA', date: '$(date +"%Y-%m-%d %H:%M:%S")' };" > ./src/assets/git-info.js
+
+  # Build (automatically exports to out/ when output: "export" is set)
+  - name: "node:22"
+    entrypoint: npm
+    args: ["run", "build"]
+
+  # Deploy to App Engine (Static Hosting)
+  - name: "gcr.io/google.com/cloudsdktool/cloud-sdk"
+    entrypoint: gcloud
+    args:
+      - "app"
+      - "deploy"
+      - "--quiet"
+
+  # Optional: Delete old App Engine versions
+  - name: "gcr.io/cloud-builders/gcloud"
+    entrypoint: "bash"
+    args:
+      - "-c"
+      - |
+        versions=$(gcloud app versions list \
+          --service default \
+          --sort-by '~VERSION.ID' \
+          --format 'value(VERSION.ID)' | sed 1,2d)
+        for version in $versions; do
+          gcloud app versions delete "$version" \
+            --service default \
+            --quiet
+        done
+
+timeout: 1200s
+
+options:
+  logging: CLOUD_LOGGING_ONLY
