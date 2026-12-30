@@ -17,7 +17,7 @@ handlers:
     upload: out/index.html
 
   # Other static assets (images, fonts, XML/JSON, sitemap, etc.)
-  - url: /(.*\.(png|jpg|jpeg|gif|svg|ico|css|js|webp|woff|woff2|ttf|txt|xml|json|webmanifest))$
+  - url: /(.*\.(png|jpg|jpeg|gif|svg|ico|css|js|webp|woff|woff2|ttf|txt|xml|json|webmanifest|mp4))$
     static_files: out/\1
     upload: out/(.*)
 
