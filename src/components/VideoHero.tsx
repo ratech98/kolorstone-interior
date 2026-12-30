@@ -1,35 +1,41 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import AnimatedText from "@/components/AnimatedText";
 import { trackEvent } from "@/lib/analytics";
 import { SITE } from "@/lib/site";
 
 export default function VideoHero() {
+  const [videoSrc, setVideoSrc] = useState<string>();
+
+  useEffect(() => {
+    const desktopQuery = window.matchMedia("(min-width: 1024px)");
+    const updateVideo = () =>
+      setVideoSrc(
+        desktopQuery.matches
+          ? "/videos/hero-desktop.mp4"
+          : "/videos/hero-mobile.mp4",
+      );
+
+    updateVideo();
+    desktopQuery.addEventListener("change", updateVideo);
+    return () => desktopQuery.removeEventListener("change", updateVideo);
+  }, []);
+
   return (
     <section className="relative w-full min-h-screen flex items-center overflow-hidden bg-[#14120f] font-satoshi">
-      {/* Mobile Background Video */}
-      <video
-        src="/videos/hero-mobile.mp4"
-        autoPlay
-        loop
-        muted
-        playsInline
-        preload="auto"
-        className="block lg:hidden absolute inset-0 w-full h-full object-cover"
-      />
-
-      {/* Desktop Background Video */}
-      <video
-        src="/videos/hero-desktop.mp4"
-        autoPlay
-        loop
-        muted
-        playsInline
-        preload="auto"
-        className="hidden lg:block absolute inset-0 w-full h-full object-cover"
-      />
+      {videoSrc && (
+        <video
+          src={videoSrc}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="metadata"
+          className="absolute inset-0 w-full h-full object-cover"
+        />
+      )}
 
       {/* Dark Gradient Overlay for Text Readability */}
       <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/50 to-black/30 lg:bg-gradient-to-r lg:from-black/80 lg:via-black/55 lg:to-black/25 pointer-events-none" />
