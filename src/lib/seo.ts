@@ -153,6 +153,7 @@ export const seoData = new Map<string, Metadata>([
     {
       title: "About Us",
       description: "Learn about Kolorstones Home Interiors. We are a premium interior design studio in Thanjavur specializing in modern and functional living spaces.",
+      alternates: { canonical: "/about" },
     }
   ],
   [
@@ -160,6 +161,7 @@ export const seoData = new Map<string, Metadata>([
     {
       title: "Our Portfolio",
       description: "Browse our diverse interior design portfolio featuring modern residential, commercial, and luxury spaces designed by Kolorstones Home Interiors.",
+      alternates: { canonical: "/projects" },
     }
   ],
   [
@@ -167,6 +169,7 @@ export const seoData = new Map<string, Metadata>([
     {
       title: "Contact Us",
       description: "Get in touch with Kolorstones Home Interiors. Visit our studio in Thanjavur or contact us for a consultation regarding your next interior design project.",
+      alternates: { canonical: "/contact" },
     }
   ],
 ]);
